@@ -237,15 +237,15 @@ const APIIntegration = () => {
                 </div>
               </div>
               <div
-                className="absolute hidden md:block inset-0 bottom-0 right-0 -z-10"
+                className="absolute hidden md:block inset-0 bottom-0 left-30 -z-10"
                 style={{
-                  background: `radial-gradient(circle 400px at 80%, #055835 0%, rgba(241, 109, 15, 0) 100%)`,
+                  background: `radial-gradient(circle 200px at 20%, #055835 0%, rgba(241, 109, 15, 0) 100%)`,
                 }}
               />
               <div
-                className="absolute hidden md:block inset-0 bottom-0 left-30 -z-10"
+                className="absolute hidden md:block inset-0 bottom-0 right-0 -z-10"
                 style={{
-                  background: `radial-gradient(circle 300px at 20%, #055835 0%, rgba(241, 109, 15, 0) 100%)`,
+                  background: `radial-gradient(circle 300px at 80%, #055835 0%, rgba(241, 109, 15, 0) 100%)`,
                 }}
               />
             </div>
@@ -349,7 +349,9 @@ const APIIntegration = () => {
                 FUNCTIONALITY, ENSURING A SEAMLESS AND ENJOYABLE VIEWING
                 EXPERIENCE.
               </div>
-              <div className="text-lg mt-14 xl:mt-20 tracking-[0.6em]">P L A Y E R</div>
+              <div className="text-lg mt-14 xl:mt-20 tracking-[0.6em]">
+                P L A Y E R
+              </div>
               <div className="mt-10 w-full z-0 relative">
                 <div className="tracking-[0.2em] text-xs lg:text-lg">
                   MOBILE
