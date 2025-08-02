@@ -90,7 +90,7 @@ const APIIntegration = () => {
 
   return (
     <div
-      className="w-full bg-no-repeat pt-10"
+      className="w-full bg-[#050302] bg-no-repeat pt-10"
       style={{
         backgroundImage: `url(${APIIntegrationBG.src})`,
         backgroundSize: "100%, 100%",
@@ -280,7 +280,7 @@ const APIIntegration = () => {
         </div>
       </CustomContainer>
       <div
-        className="w-full bg-no-repeat"
+        className="w-full bg-[#050302] bg-no-repeat"
         style={{
           backgroundImage: `url(${IOSAndAndroidBG.src})`,
           backgroundSize: "100%, 100%",

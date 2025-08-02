@@ -36,7 +36,7 @@ const Exclusive = () => {
           </div>
         </div>
         <div
-          className="relative py-10 lg:py-40 bg-contain bg-no-repeat"
+          className="relative py-10  lg:py-40 bg-contain bg-no-repeat"
           style={{ backgroundImage: `url(${EXCLUSIVECONTENTBG.src})` }}
         >
           <Carousel className="select-none z-50">
