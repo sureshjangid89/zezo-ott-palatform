@@ -293,7 +293,7 @@ const APIIntegration = () => {
               </div>
               <div className="pt-30 mx-auto space-y-20 xl:space-y-0 xl:py-0">
                 <div className="mx-3 lg:mx-8 2xl:mx-2">
-                  <div className="border mx-auto xl:ms-auto xl:me-15 rounded-xs w-fit relative z-0">
+                  <div className="border mx-auto rounded-xs w-fit relative z-0">
                     <span className="absolute tracking-[0.2em] -top-12 right-1/6 text-lg before:content-[''] before:w-full before:absolute before:-right-[calc(50%+20px)] before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
                       iOS
                     </span>
