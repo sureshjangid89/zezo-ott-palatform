@@ -77,7 +77,7 @@ const BeautifullyDesigned = () => {
     >
       <CustomContainer margin={false}>
         <div className="subheader-one">
-          <p className="md:px-50 mx-3 lg:mx-8 2xl:mx-2 py-5 lg:py-10">
+          <p className="md:px-50 mx-3 lg:mx-8 2xl:mx-2 py-5 lg:py-10 font-[200]">
             Engage users with{" "}
             <span className="font-[700]">beautifully designed</span>,
             feature-rich mobile apps.Unlock{" "}

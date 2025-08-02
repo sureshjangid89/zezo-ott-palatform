@@ -34,7 +34,7 @@ const DynamicWorld = () => {
       {/* Second Section */}
       {/* bg-[#005935] */}
       <div className="relative">
-        <Image src={ExclusiveImgMiddle} className="w-full" alt="Exclusive" />
+        <Image src={ExclusiveImgMiddle} className="hidden md:block w-full" alt="Exclusive" />
         <div className="absolute inset-0 -translate-y-0 md:-translate-y-1/54 lg:-translate-y-1/10">
           <Image src={ExclusiveImgTop} className="w-full" alt="Exclusive" />
         </div>

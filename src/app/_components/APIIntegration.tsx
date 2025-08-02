@@ -177,9 +177,9 @@ const APIIntegration = () => {
             </Carousel>
           </div>
           <div className="pt-40 pb-20 xl:py-80 relative mx-3 lg:mx-8 2xl:mx-2">
-            <div className="p-2 border rounded-sm w-fit relative z-0">
+            <div className="lg:p-2 border rounded-sm w-fit relative z-0">
               <div className="shadow-[0px_0px_100px_10px_#055835] w-fit">
-                <span className="absolute -top-12 left-0 tracking-[0.2em] lg:text-lg before:content-[''] before:w-[300px] before:xl:absolute before:-right-40 before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
+                <span className="absolute -top-8 md:-top-12 left-0 tracking-[0.2em] lg:text-lg before:content-[''] before:w-[300px] before:lg:absolute before:-right-40 before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
                   Smart TVS & Apple TV and Android TV
                 </span>
                 <Image src={AvengersEndgame} alt="Avengers Endgame" />
@@ -216,7 +216,7 @@ const APIIntegration = () => {
                 <Image
                   src={ZombieReddy}
                   alt="Zombie Reddy"
-                  className="xl:-mt-[10%] xl:ml-[25%] z-10 border rounded-sm p-2"
+                  className="xl:-mt-[10%] xl:ml-[25%] z-10 border rounded-sm xl:p-2"
                 />
               </div>
               <div className="md:absolute mt-6 mx-auto xl:mt-0 xl:mx-0 bottom-0 left-15 z-10 grid place-items-center border space-y-8 bg-black w-fit py-8 px-2">
@@ -237,13 +237,13 @@ const APIIntegration = () => {
                 </div>
               </div>
               <div
-                className="absolute inset-0 bottom-0 right-0 -z-10"
+                className="absolute hidden md:block inset-0 bottom-0 right-0 -z-10"
                 style={{
                   background: `radial-gradient(circle 400px at 80%, #055835 0%, rgba(241, 109, 15, 0) 100%)`,
                 }}
               />
               <div
-                className="absolute inset-0 bottom-0 left-30 -z-10"
+                className="absolute hidden md:block inset-0 bottom-0 left-30 -z-10"
                 style={{
                   background: `radial-gradient(circle 300px at 20%, #055835 0%, rgba(241, 109, 15, 0) 100%)`,
                 }}
@@ -254,8 +254,8 @@ const APIIntegration = () => {
       </CustomContainer>
       <CustomContainer>
         <div className="py-10 relative space-y-5 lg:space-y-0">
-          <div className="border rounded-xs w-fit relative z-0">
-            <span className="lg:absolute tracking-[0.2em] -top-12 left-0 lg:text-lg before:content-[''] before:w-full before:lg:absolute before:-right-[calc(50%+20px)] before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
+          <div className="border mt-2 lg:mt-0 rounded-xs w-fit relative z-0">
+            <span className="lg:absolute tracking-[0.2em] -top-12 left-0 text-xs lg:text-lg before:content-[''] before:w-full before:lg:absolute before:-right-[calc(50%+20px)] before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
               IPAD AND ANDROID TABLETS
             </span>
             {/* <span className="absolute tracking-[0.2em] rotate-90 top-1/2 leading-0 w-1/2 -right-55 text-lg before:content-[''] before:w-full before:absolute before:-left-[calc(50%+20px)] before:-translate-x-1/2 before:top-1/2  before:-translate-y-1/2 before:h-[1px] before:bg-white before:rounded-full">
@@ -263,11 +263,15 @@ const APIIntegration = () => {
             </span> */}
             <Image src={IPADANDROID} alt="Ipad and Android" />
           </div>
-          <div className="lg:absolute bottom-1/8 right-0 border rounded-xs w-fit z-0">
-            <span className="lg:absolute tracking-[0.2em] -top-12 right-0 lg:text-lg before:content-[''] before:w-full before:lg:absolute before:-left-[calc(50%+20px)] before:-translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
+          <div className="lg:absolute bottom-1/8 right-0 z-0">
+            <span className="lg:absolute tracking-[0.2em] -top-12 right-0 text-xs lg:text-lg before:content-[''] before:w-full before:lg:absolute before:-left-[calc(50%+20px)] before:-translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
               LANDSCAPE
             </span>
-            <Image src={AdminDarshoo} alt="Darshoo Admin Panel" />
+            <Image
+              src={AdminDarshoo}
+              className="border rounded-xs w-fit mt-2 lg:mt-0"
+              alt="Darshoo Admin Panel"
+            />
           </div>
         </div>
       </CustomContainer>
@@ -279,30 +283,34 @@ const APIIntegration = () => {
         }}
       >
         <CustomContainer margin={false} className="z-10 relative">
-          <div className="pt-10 xl:py-20">
+          <div className="pt-10 lg:py-20">
             <div className="flex items-center justify-center w-full text-white tracking-widest">
-              <div className="flex-grow border-t border-white/80"></div>
-              <span className="px-4 text-lg uppercase tracking-[0.2em]">
+              <div className="ms-3 flex-grow border-t border-white/80"></div>
+              <span className="px-4 lg:text-lg uppercase tracking-[0.2em]">
                 iOS and Android Mobile
               </span>
-              <div className="flex-grow border-t border-white/80"></div>
+              <div className="me-3 flex-grow border-t border-white/80"></div>
             </div>
-            <div className="pt-20 xl:py-20 grid grid-cols-1 xl:grid-cols-2 relative w-full">
-              <div className="mx-auto xl:mt-20 xl:ml-35 self-center  z-20">
-                <Image src={DownloadBubble} alt="EpisodesScreen" />
+            <div className="pt-20 lg:py-20 grid grid-cols-1 lg:grid-cols-2 relative w-full">
+              <div className="mx-auto lg:mt-20 lg:ml-35 self-center  z-20">
+                <Image
+                  src={DownloadBubble}
+                  className="w-[80%] mx-auto lg:mx-0 lg:w-auto"
+                  alt="EpisodesScreen"
+                />
               </div>
-              <div className="pt-30 mx-auto space-y-20 xl:space-y-0 xl:py-0">
-                <div className="mx-3 lg:mx-8 2xl:mx-2">
+              <div className="pt-30 mx-auto space-y-20 lg:space-y-0 lg:py-0">
+                <div className="mx-3 lg:mx-8 xl:mx-2">
                   <div className="border mx-auto rounded-xs w-fit relative z-0">
                     <span className="absolute tracking-[0.2em] -top-12 right-1/6 text-lg before:content-[''] before:w-full before:absolute before:-right-[calc(50%+20px)] before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
                       iOS
                     </span>
-                    <span className="absolute tracking-[0.2em] rotate-90 top-1/2 leading-0 w-1/2 -right-1/3 text-lg before:content-[''] before:w-full before:xl:absolute before:-left-[calc(50%+20px)] before:-translate-x-1/2 before:top-1/2  before:-translate-y-1/2 before:h-[1px] before:bg-white before:rounded-full"></span>
+                    <span className="absolute tracking-[0.2em] rotate-90 top-1/2 leading-0 w-1/2 -right-1/3 text-lg before:content-[''] before:w-full before:lg:absolute before:-left-[calc(50%+20px)] before:-translate-x-1/2 before:top-1/2  before:-translate-y-1/2 before:h-[1px] before:bg-white before:rounded-full"></span>
                     <Image src={IOS} alt="IOS" />
                   </div>
                 </div>
-                <div className="xl:absolute w-full top-1/4 left-0">
-                  <div className="mx-3 lg:mx-8 2xl:mx-2">
+                <div className="lg:absolute w-full top-1/4 left-0">
+                  <div className="mx-3 lg:mx-8 xl:mx-2">
                     <div className="border z-10 mx-auto rounded-xs w-fit relative">
                       <span className="absolute tracking-[0.2em] -top-12 left-0 text-lg before:content-[''] before:w-full before:absolute before:-right-[calc(50%+20px)] before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
                         ANDROID
@@ -311,7 +319,7 @@ const APIIntegration = () => {
                       <Image src={ANDROID} alt="ANDROID" />
                     </div>
                   </div>
-                  <div className="hidden xl:block border-t border-l xl:border-l-0 2xl:border-l border-r border-b xl:me-15 rounded-xs w-fit relative lg:-mt-[20%] z-0">
+                  <div className="hidden xl:block border-t border-l lg:border-l-0 xl:border-l border-r border-b lg:me-15 rounded-xs w-fit relative lg:-mt-[20%] z-0">
                     <Image src={EpisodesScreen} alt="EpisodesScreen" />
                   </div>
                 </div>
@@ -319,19 +327,19 @@ const APIIntegration = () => {
             </div>
           </div>
         </CustomContainer>
-        <CustomContainer className="pt-40 xl:pt-80 relative z-0">
+        <CustomContainer className="pt-20 xl:pt-80 relative z-0">
           <div className="text-center">
             <div>
-              <div className="text-[35px] lg:text-[63px] font-[700] leading-10 lg:leading-15 xl:leading-20">
+              <div className="text-[20px] leading-6 md:text-[35px] lg:text-[63px] font-[700] md:leading-10 lg:leading-15 xl:leading-20">
                 USER-FRIENDLY INTERFACE EXPERIENCE
                 <div
                   className="absolute top-0 left-0 w-full h-full -z-20"
                   style={{
-                    background: `radial-gradient(ellipse 40% 30% at 50% 30%, #00FF9950 0%, rgba(241, 109, 15, 0) 100%)`,
+                    background: `radial-gradient(ellipse 40% 30% at 50% 20%, #00FF9950 0%, rgba(241, 109, 15, 0) 100%)`,
                   }}
                 />
               </div>
-              <div className="mt-10 text-sm lg:text-md leading-5 lg:px-30 lg:leading-8">
+              <div className="mt-4 font-[200] md:mt-10 text-xs lg:text-md leading-5 lg:px-30 lg:leading-8">
                 DISCOVER A USER-FRIENDLY INTERFACE WITH INTUITIVE NAVIGATION,
                 PERSONALIZED RECOMMENDATIONS, AND EASY-TO-USE SEARCH
                 FUNCTIONALITY, ENSURING A SEAMLESS AND ENJOYABLE VIEWING
@@ -339,7 +347,9 @@ const APIIntegration = () => {
               </div>
               <div className="text-lg mt-20 tracking-[0.6em]">P L A Y E R</div>
               <div className="mt-10 w-full z-0 relative">
-                <div className="tracking-[0.2em]">MOBILE</div>
+                <div className="tracking-[0.2em] text-xs lg:text-lg">
+                  MOBILE
+                </div>
                 <Image
                   src={MOBILE}
                   className="mx-auto border xl:mt-5"
@@ -348,7 +358,7 @@ const APIIntegration = () => {
               </div>
               <div className="mt-2 flex justify-between gap-4 relative xl:-mt-[2%] -z-10">
                 <div className="relative">
-                  <span className="xl:absolute tracking-[0.2em] -top-12 left-1/4 text-lg before:content-[''] before:w-full before:xl:absolute before:-left-[calc(50%+20px)] before:-translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
+                  <span className="xl:absolute tracking-[0.2em] -top-12 left-1/4 text-xs lg:text-lg before:content-[''] before:w-full before:xl:absolute before:-left-[calc(50%+20px)] before:-translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
                     SMART TV
                   </span>
                   <Image
@@ -358,7 +368,7 @@ const APIIntegration = () => {
                   />
                 </div>
                 <div className="relative">
-                  <span className="xl:absolute tracking-[0.2em] -top-12 right-1/4 text-lg before:content-[''] before:w-full before:xl:absolute before:-right-[calc(50%+20px)] before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
+                  <span className="xl:absolute tracking-[0.2em] -top-12 right-1/4 text-xs lg:text-lg before:content-[''] before:w-full before:xl:absolute before:-right-[calc(50%+20px)] before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
                     ANDROID TV
                   </span>
                   <Image
@@ -369,13 +379,13 @@ const APIIntegration = () => {
                 </div>
               </div>
               <div className="w-full relative mt-10 xl:-mt-[1%] -z-20">
-                <span className="xl:absolute tracking-[0.2em] rotate-90 top-1/4 leading-0 w-1/2 right-10 text-lg before:content-[''] before:w-1/4 before:xl:absolute before:right-5 before:-translate-x-1/2 before:top-1/2 before:h-[1px] before:bg-white before:rounded-full">
+                <span className="xl:absolute tracking-[0.2em] rotate-90 top-1/4 leading-0 w-1/2 right-10 text-xs lg:text-lg before:content-[''] before:w-1/4 before:xl:absolute before:right-5 before:-translate-x-1/2 before:top-1/2 before:h-[1px] before:bg-white before:rounded-full">
                   APPLE TV
                 </span>
                 <Image src={APPLETV} className="mx-auto border" alt="APPLETV" />
               </div>
             </div>
-            <div className="mt-10 text-xs lg:text-md lg:px-30 leading-8">
+            <div className="mt-10 text-xs lg:text-md lg:px-30 font-[200] md:font-[400] leading-4">
               <span className="text-[#00FF99]">AT ZEZO</span>, WE ARE COMMITTED
               TO HELPING YOU CREATE A POWERFUL, USER-FRIENDLY, AND <br />
               <span className="text-[#00FF99]">
@@ -388,7 +398,7 @@ const APIIntegration = () => {
             <Image
               src={TextIcons}
               width={400}
-              className="mx-auto mt-10"
+              className="mx-auto mt-10 w-[50%] lg:w-auto"
               alt="About Project Text Icons"
             />
           </div>

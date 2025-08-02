@@ -6,7 +6,7 @@ import Features from "./_components/Features";
 
 export default function Home() {
   return (
-    <div className="space-y-15 md:space-y-25">
+    <div className="space-y-10 md:space-y-25">
       <About />
       <Exclusive />
       <Features />

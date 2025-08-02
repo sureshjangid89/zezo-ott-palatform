@@ -95,7 +95,7 @@ const Features = () => {
               >
                 <div className="relative">
                   <Image src={item.img} alt={item.name} />
-                  <span className="font-[700] text-[100px] lg:text-[184px] absolute -left-15 inset-y-full leading-0">
+                  <span className="font-[700] text-[100px] lg:text-[184px] absolute -left-8 inset-y-full leading-0">
                     {index + 1}
                   </span>
                 </div>
