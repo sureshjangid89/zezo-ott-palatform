@@ -87,7 +87,7 @@ const Features = () => {
           }}
         />
         <Carousel>
-          <CarouselContent className="pr-[15%]">
+          <CarouselContent className="ml-[10%] pr-[15%]">
             {CarouselData.map((item, index) => (
               <CarouselItem
                 key={index}
