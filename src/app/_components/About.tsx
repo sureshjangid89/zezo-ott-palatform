@@ -17,7 +17,7 @@ const About = () => {
         <div className="subheader-one mx-3 lg:mx-8">
           <h1 className="header-one text-primary-kolar">ABOUT THE PROJECT</h1>
           <div className="mt-3 lg:mt-5 space-y-1 lg:space-y-0">
-            <p className="text-left lg:text-center">
+            <p className="text-left lg:text-center font-[200]">
               ZEZO is an innovative Indian VOD (Video-on-Demand) platform that
               boasts an extensive library of{" "}
               <span className="font-[700]">India-centric</span> content.
@@ -58,7 +58,7 @@ const About = () => {
               alt="About Project Text Icons"
             />
           </div>
-          <p className="subheader-one 2xl:px-90">
+          <p className="subheader-one 2xl:px-90 font-[200]">
             Reach a vast audience by offering seamless, user-friendly apps for
             every device Android and iOS devices.
           </p>

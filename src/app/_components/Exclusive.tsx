@@ -24,11 +24,11 @@ const Exclusive = () => {
         <div className="subheader-one mx-3 lg:mx-8 2xl:mx-2">
           <h2 className="header-one text-primary-kolar">EXCLUSIVE CONTENTS</h2>
           <div className="mt-3 lg:mt-5 space-y-1 lg:space-y-0 lg:flex gap-10">
-            <p className="text-left lg:text-right">
+            <p className="text-left lg:text-right font-[200]">
               we specialize in crafting cutting-edge OTT (Over-The-Top) app
               solutions that redefine the way you deliver and manage content.
             </p>
-            <p className="text-left">
+            <p className="text-left font-[200]">
               Our holistic approach to app development covers a wide range of
               features to ensure your success in the ever-evolving digital media
               landscape.

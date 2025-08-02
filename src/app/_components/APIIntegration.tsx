@@ -98,7 +98,7 @@ const APIIntegration = () => {
     >
       <CustomContainer>
         <div className="subheader-one mt-6 md:mt-10">
-          <div className="text-lg lg:text-xl">API Integration:</div>
+          <div className="text-lg lg:text-xl font-[700]">API Integration:</div>
           <div className="mt-3 lg:mt-5 font-[200] text-left md:text-center space-y-2 md:space-y-0">
             <p>
               <span className="font-[700]">Payment Gateway Integration</span> :
@@ -141,7 +141,7 @@ const APIIntegration = () => {
               MULTI - DEVICE AVAILABILITY
             </div>
             <div className="mt-3 font-[200] lg:mt-5 text-left md:text-center space-y-2 md:space-y-0">
-              <p className="px-0 md:px-50">
+              <p className="px-0 md:px-30">
                 ENJOY <span className="font-[700]">ZEZO</span> ON IOS AND{" "}
                 <span className="font-[700]">ANDROID PHONES</span> AND{" "}
                 <span className="font-[700]">

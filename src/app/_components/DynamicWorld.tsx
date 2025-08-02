@@ -24,8 +24,8 @@ const DynamicWorld = () => {
     >
       <CustomContainer>
         <div className="subheader-one">
-          <p className="2xl:px-50 py-15 lg:py-30">
-            Discover the Zezo advantage in OTT app development. Our
+          <p className="2xl:px-50 py-15 lg:px-30 lg:py-30 font-[200]">
+            Discover the <span className="font-[700]">Zezo</span> advantage in OTT app development. Our
             comprehensive suite of features empowers you to succeed in the{" "}
             <span className="font-[700]">dynamic world of digital</span> media.
           </p>
@@ -41,10 +41,10 @@ const DynamicWorld = () => {
         <CustomContainer className="relative bg-[#005935] lg:bg-transparent lg:absolute z-50 inset-0">
           <div className="grid lg:flex justify-between gap-4 pt-5 lg:pt-10">
             <div className="flex-1/3">
-              <div className="text-[20px] md:text-[40px] font-[700] leading-8 md:leading-11">
+              <div className="text-[20px] md:text-[35px] font-[700] leading-8 md:leading-11">
                 Extract Unlimited Revenue With Built-In Monetization Models
               </div>
-              <p className="text-sm md:text-lg mt-2 md:mt-4">
+              <p className="text-sm md:text-md mt-2 md:mt-4">
                 Monetize your content through a combinations of revenue
                 generations mechanisms across Web, Motile & TV
               </p>
