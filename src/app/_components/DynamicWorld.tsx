@@ -25,8 +25,9 @@ const DynamicWorld = () => {
       <CustomContainer>
         <div className="subheader-one">
           <p className="2xl:px-50 py-15 lg:px-30 lg:py-30 font-[200]">
-            Discover the <span className="font-[700]">Zezo</span> advantage in OTT app development. Our
-            comprehensive suite of features empowers you to succeed in the{" "}
+            Discover the <span className="font-[700]">Zezo</span> advantage in
+            OTT app development. Our comprehensive suite of features empowers
+            you to succeed in the{" "}
             <span className="font-[700]">dynamic world of digital</span> media.
           </p>
         </div>
@@ -34,8 +35,12 @@ const DynamicWorld = () => {
       {/* Second Section */}
       {/* bg-[#005935] */}
       <div className="relative">
-        <Image src={ExclusiveImgMiddle} className="hidden md:block w-full" alt="Exclusive" />
-        <div className="absolute inset-0 -translate-y-0 md:-translate-y-1/54 lg:-translate-y-1/10">
+        <Image
+          src={ExclusiveImgMiddle}
+          className="hidden lg:block w-full"
+          alt="Exclusive"
+        />
+        <div className="absolute inset-0 hidden lg:block w-full -translate-y-0 md:-translate-y-1/54 lg:-translate-y-1/10">
           <Image src={ExclusiveImgTop} className="w-full" alt="Exclusive" />
         </div>
         <CustomContainer className="relative bg-[#005935] lg:bg-transparent lg:absolute z-50 inset-0">
@@ -105,9 +110,13 @@ const DynamicWorld = () => {
       </div>
       <div className="relative w-full">
         <div className="absolute w-full -bottom-4 bg-black right-0 h-5 md:h-10 z-20" />
-        <Image src={DYNAMICIMGBottom} alt="Exclusive" className="w-full"  />
+        <Image src={DYNAMICIMGBottom} alt="Exclusive" className="w-full" />
         <div className="absolute inset-0 top-0 h-fit">
-          <Image src={ExclusiveImgBottom} className="w-full h-full" alt="Exclusive" />
+          <Image
+            src={ExclusiveImgBottom}
+            className="w-full h-full"
+            alt="Exclusive"
+          />
         </div>
       </div>
     </div>

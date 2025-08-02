@@ -176,7 +176,7 @@ const APIIntegration = () => {
               <CarouselNext />
             </Carousel>
           </div>
-          <div className="pt-30 pb-20 xl:py-80 relative mx-3 lg:mx-8 2xl:mx-2">
+          <div className="pt-30 pb-20 xl:py-50 relative mx-3 lg:mx-8 2xl:mx-2">
             <div className="lg:p-2 border rounded-sm w-fit relative z-0">
               <div className="shadow-[0px_0px_100px_10px_#055835] w-fit">
                 <span className="absolute -top-8 font-[500] md:-top-12 left-0 tracking-[0.2em] lg:text-lg before:content-[''] before:w-[300px] before:lg:absolute before:-right-40 before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
