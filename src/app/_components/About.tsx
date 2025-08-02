@@ -1,6 +1,5 @@
-import UnderTextImg from "@/assets/svg/AboutImgUnderText.svg";
 import TextIcons from "@/assets/svg/AboutImgTextIcons.svg";
-import AboutImg from "@/assets/svg/AboutProjectImg.svg";
+import AboutImg from "@/assets/images/AboutProjectImg.png";
 import CustomContainer from "@/components/CustomContainer";
 import Image from "next/image";
 
@@ -41,11 +40,16 @@ const About = () => {
             <Image src={AboutImg} className="mx-auto" alt="About Project" />
           </div>
           <div>
-            <Image
+            {/* <Image
               src={UnderTextImg}
               className="mx-auto w-[90%] md:w-[60%] 2xl:w-auto"
               alt="About Project Text"
-            />
+            /> */}
+            <div className="text-center text-[10px] md:text-sm  lg:text-xl my-5 md:my-10">
+              [ &nbsp;PHONE&nbsp; ] &nbsp;•&nbsp; [ &nbsp;TABLET&nbsp; ]
+              &nbsp;•&nbsp; [ &nbsp;WEB&nbsp; ] &nbsp;•&nbsp; [ &nbsp;SMART
+              TV&nbsp; ] &nbsp;•&nbsp; [ &nbsp;ANDROID TV&nbsp; ]
+            </div>
           </div>
           <div>
             <Image

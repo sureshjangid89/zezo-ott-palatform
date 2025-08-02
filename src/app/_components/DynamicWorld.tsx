@@ -1,6 +1,9 @@
 import BUILTINOTTIMG from "@/assets/svg/BuildInOTTimg.svg";
-import BUILTINBGONE from "@/assets/svg/BuiltInBGOne.svg";
-import DYNAMICIMGBG from "@/assets/svg/Exclusive/DYNAMICWORLD.svg";
+import DYNAMICIMGBottom from "@/assets/svg/Exclusive/DYNAMICWORLDBottom.svg";
+import DYNAMICIMGBG from "@/assets/svg/Exclusive/DYNAMICWORLDNew.svg";
+import ExclusiveImgBottom from "@/assets/svg/Exclusive/ExclusiveImgBottom.svg";
+import ExclusiveImgMiddle from "@/assets/svg/Exclusive/ExclusiveImgMiddle.svg";
+import ExclusiveImgTop from "@/assets/svg/Exclusive/ExclusiveImgTop.svg";
 import CustomContainer from "@/components/CustomContainer";
 import {
   Accordion,
@@ -14,15 +17,14 @@ const DynamicWorld = () => {
   return (
     // First Section
     <div
-      className="bg-no-repeat"
+      className="bg-no-repeat xl:bg-contain"
       style={{
         backgroundImage: `url(${DYNAMICIMGBG.src})`,
-        backgroundSize: "100%, 100%",
       }}
     >
       <CustomContainer>
         <div className="subheader-one">
-          <p className="2xl:px-50 py-30">
+          <p className="2xl:px-50 py-15 lg:py-30">
             Discover the Zezo advantage in OTT app development. Our
             comprehensive suite of features empowers you to succeed in the{" "}
             <span className="font-[700]">dynamic world of digital</span> media.
@@ -30,20 +32,19 @@ const DynamicWorld = () => {
         </div>
       </CustomContainer>
       {/* Second Section */}
-      <div
-        className="bg-no-repeat lg:bg-contain"
-        style={{
-          backgroundImage: `url(${BUILTINBGONE.src})`,
-          backgroundSize: "100%, 100%",
-        }}
-      >
-        <CustomContainer>
-          <div className="grid lg:flex justify-between gap-4 py-10">
-            <div className="flex-1/2">
-              <div className="text-[40px] font-[700] leading-11">
+      {/* bg-[#005935] */}
+      <div className="relative">
+        <Image src={ExclusiveImgMiddle} className="w-full" alt="Exclusive" />
+        <div className="absolute inset-0 -translate-y-0 md:-translate-y-1/54 lg:-translate-y-1/10">
+          <Image src={ExclusiveImgTop} className="w-full" alt="Exclusive" />
+        </div>
+        <CustomContainer className="relative bg-[#005935] lg:bg-transparent lg:absolute z-50 inset-0">
+          <div className="grid lg:flex justify-between gap-4 pt-5 lg:pt-10">
+            <div className="flex-1/3">
+              <div className="text-[20px] md:text-[40px] font-[700] leading-8 md:leading-11">
                 Extract Unlimited Revenue With Built-In Monetization Models
               </div>
-              <p className="text-lg mt-2 lg:mt-4">
+              <p className="text-sm md:text-lg mt-2 md:mt-4">
                 Monetize your content through a combinations of revenue
                 generations mechanisms across Web, Motile & TV
               </p>
@@ -101,6 +102,13 @@ const DynamicWorld = () => {
             </div>
           </div>
         </CustomContainer>
+      </div>
+      <div className="relative w-full">
+        <div className="absolute w-full -bottom-4 bg-black right-0 h-5 md:h-10 z-20" />
+        <Image src={DYNAMICIMGBottom} alt="Exclusive" className="w-full"  />
+        <div className="absolute inset-0 top-0 h-fit">
+          <Image src={ExclusiveImgBottom} className="w-full h-full" alt="Exclusive" />
+        </div>
       </div>
     </div>
   );

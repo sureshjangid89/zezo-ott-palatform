@@ -20,7 +20,7 @@ function AccordionItem({
     <AccordionPrimitive.Item
       data-slot="accordion-item"
       className={cn(
-        "border rounded-md px-4 py-2 my-4 cursor-pointer bg-white/50 backdrop-blur-[29px] border-[#FFFFFF66]",
+        "border rounded-md px-2 md:px-4 py-0.5 md:py-2 my-4 cursor-pointer bg-white/50 backdrop-blur-[29px] border-[#FFFFFF66]",
         "data-[state=open]:border-white data-[state=closed]:bg-[#D9D9D91A]",
         className
       )}
@@ -39,7 +39,7 @@ function AccordionTrigger({
       <AccordionPrimitive.Trigger
         data-slot="accordion-trigger"
         className={cn(
-          "group data-[state=closed]:text-white data-[state=open]:text-black focus-visible:border-ring cursor-pointer focus-visible:ring-ring/50 flex flex-1 items-start justify-between gap-4 rounded-md py-4 text-left text-lg font-[600] transition-all outline-none focus-visible:ring-[3px] disabled:pointer-events-none disabled:opacity-50 [&[data-state=open]>svg]:rotate-180",
+          "group data-[state=closed]:text-white items-center data-[state=open]:text-black focus-visible:border-ring cursor-pointer focus-visible:ring-ring/50 flex flex-1 md:items-start justify-between gap-4 rounded-md py-4 text-left text-xs md:text-lg font-[600] transition-all outline-none focus-visible:ring-[3px] disabled:pointer-events-none disabled:opacity-50 [&[data-state=open]>svg]:rotate-180",
           className
         )}
         {...props}
@@ -67,7 +67,7 @@ function AccordionContent({
   return (
     <AccordionPrimitive.Content
       data-slot="accordion-content"
-      className="data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down overflow-hidden text-sm text-[#292F2C]"
+      className="data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down overflow-hidden text-xs md:text-sm text-[#292F2C]"
       {...props}
     >
       <div className={cn("pt-0 pb-4", className)}>{children}</div>

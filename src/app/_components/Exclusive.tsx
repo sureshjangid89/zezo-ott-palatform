@@ -9,6 +9,7 @@ import {
 } from "@/components/ui/carousel";
 import Image from "next/image";
 // import CATCHUPTV from "@/assets/svg/Exclusive/CATCHCUPTV.svg";
+import EXCLUSIVECONTENTBG from "@/assets/svg/ExclusiveContentbg.svg";
 import HYBRID from "@/assets/svg/Exclusive/HYBRID.svg";
 // import SVOD from "@/assets/svg/Exclusive/SVOD.svg";
 import TVOD from "@/assets/svg/Exclusive/TVOD.svg";
@@ -34,8 +35,11 @@ const Exclusive = () => {
             </p>
           </div>
         </div>
-        <div className="relative">
-          <Carousel className="py-10 lg:py-40">
+        <div
+          className="relative py-10 lg:py-40 bg-contain bg-no-repeat"
+          style={{ backgroundImage: `url(${EXCLUSIVECONTENTBG.src})` }}
+        >
+          <Carousel className="select-none z-50">
             <CarouselContent>
               <CarouselItem className={`${basis}`}>
                 <div>
@@ -82,10 +86,21 @@ const Exclusive = () => {
             <CarouselNext />
           </Carousel>
           <div
-            className="absolute inset-x-0 top-0 h-full -z-10 pointer-events-none [--gradient-size:60%_40%] md:[--gradient-size:50%_50%]"
+            className="absolute inset-x-0 top-0 h-full z-0 pointer-events-none [--gradient-size:60%_40%] md:[--gradient-size:50%_50%]"
             style={{
-              background:
-                `radial-gradient(ellipse var(--gradient-size) at center 110%, #00FF9950 0%, rgba(241, 109, 15, 0) 100%)`,
+              background: `radial-gradient(ellipse var(--gradient-size) at center 110%, #055835 0%, rgba(241, 109, 15, 0) 100%)`,
+            }}
+          />
+          <div
+            className="absolute inset-x-0 top-0 left-0 h-full -z-10 pointer-events-none [--gradient-size:100px] lg:[--gradient-size:190px]"
+            style={{
+              background: `radial-gradient(circle var(--gradient-size) at 20%, #055835 0%, rgba(241, 109, 15, 0) 100%)`,
+            }}
+          />
+          <div
+            className="absolute inset-x-0 top-0 left-0 h-full -z-10 pointer-events-none [--gradient-size:100px] lg:[--gradient-size:190px]"
+            style={{
+              background: `radial-gradient(circle var(--gradient-size) at 70%, #055835 0%, rgba(241, 109, 15, 0) 100%)`,
             }}
           />
         </div>

@@ -1,4 +1,4 @@
-import React, { PropsWithChildren, HTMLAttributes } from "react";
+import React, { HTMLAttributes } from "react";
 
 interface CustomContainerProps extends HTMLAttributes<HTMLDivElement> {
   children?: React.ReactNode;
@@ -13,8 +13,8 @@ const CustomContainer = ({
   ...props
 }: CustomContainerProps) => {
   return (
-    <div {...props} className={`${className}`}>
-      <div className="max-w-[1440px] mx-auto">
+    <div {...props} className={`border ${className}`}>
+      <div className="max-w-[1440px] border border-red-500 mx-auto">
         <div className={`${margin ? "mx-3 lg:mx-8 2xl:mx-2" : ""}`}>
           {children}
         </div>

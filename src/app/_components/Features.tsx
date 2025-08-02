@@ -1,5 +1,6 @@
 import Bhaukaal from "@/assets/svg/Features/Bhaukaal.svg";
 import Custody from "@/assets/svg/Features/Custody.svg";
+import FeaturesBG from "@/assets/svg/Features/FeaturesBG.svg";
 import Mulan from "@/assets/svg/Features/Mulan.svg";
 import CustomContainer from "@/components/CustomContainer";
 import {
@@ -48,7 +49,7 @@ const Features = () => {
           className="absolute inset-x-0 top-0 h-full -z-10 pointer-events-none transition-all duration-300 
              [--gradient-size:60%_40%] md:[--gradient-size:35%_40%]"
           style={{
-            background: `radial-gradient(ellipse var(--gradient-size) at center 0%, #00FF9950 0%, rgba(241, 109, 15, 0) 100%)`,
+            background: `radial-gradient(ellipse var(--gradient-size) at center 0%, #055835 0%, rgba(241, 109, 15, 0) 100%)`,
           }}
         />
 
@@ -63,23 +64,48 @@ const Features = () => {
           Personalized Ad Network.
         </p>
       </div>
-      <Carousel>
-        <CarouselContent className="pr-[15%]">
-          {CarouselData.map((item, index) => (
-            <CarouselItem key={index} className={`${basis} py-20 select-none`}>
-              <div className="relative">
-                <Image src={item.img} alt={item.name} />
-                <span className="font-[700] text-[100px] lg:text-[184px] absolute -left-15 inset-y-full leading-0">
-                  {index + 1}
-                </span>
-              </div>
-            </CarouselItem>
-          ))}
-        </CarouselContent>
-
-        <CarouselPrevious />
-        <CarouselNext />
-      </Carousel>
+      <div
+        className="relative bg-no-repeat bg-center bg-contain"
+        style={{ backgroundImage: `url(${FeaturesBG.src})` }}
+      >
+        <div
+          className="absolute inset-0 top-0 h-full -z-10 pointer-events-none [--gradient-size:100px] lg:[--gradient-size:150px]"
+          style={{
+            background: `radial-gradient(circle var(--gradient-size) at 20%, #055835 0%, rgba(241, 109, 15, 0) 100%)`,
+          }}
+        />
+        <div
+          className="absolute inset-0 top-0 h-full -z-10 pointer-events-none [--gradient-size:100px] lg:[--gradient-size:150px]"
+          style={{
+            background: `radial-gradient(circle var(--gradient-size) at 55%, #055835 0%, rgba(241, 109, 15, 0) 100%)`,
+          }}
+        />
+        <div
+          className="absolute inset-0 top-0 h-full -z-10 pointer-events-none [--gradient-size:100px] lg:[--gradient-size:150px]"
+          style={{
+            background: `radial-gradient(circle var(--gradient-size) at 80%, #055835 0%, rgba(241, 109, 15, 0) 100%)`,
+          }}
+        />
+        <Carousel>
+          <CarouselContent className="pr-[15%]">
+            {CarouselData.map((item, index) => (
+              <CarouselItem
+                key={index}
+                className={`${basis} py-20 select-none`}
+              >
+                <div className="relative">
+                  <Image src={item.img} alt={item.name} />
+                  <span className="font-[700] text-[100px] lg:text-[184px] absolute -left-15 inset-y-full leading-0">
+                    {index + 1}
+                  </span>
+                </div>
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+          <CarouselPrevious />
+          <CarouselNext />
+        </Carousel>
+      </div>
     </CustomContainer>
   );
 };
