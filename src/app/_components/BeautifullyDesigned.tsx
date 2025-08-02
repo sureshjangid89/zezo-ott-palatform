@@ -1,10 +1,10 @@
-import CustomFeatures from "@/assets/svg/CustomFeatures.svg";
+import CustomFeatures from "@/assets/images/CustomFeatures.png";
 import DogInFeatures from "@/assets/svg/DogInFeatures.svg";
 import CustomContainer from "@/components/CustomContainer";
 
-import Adipurush from "@/assets/svg/BeautifullyDesign/Adipurush.svg";
-import Jawan from "@/assets/svg/BeautifullyDesign/Jawan.svg";
-import Super30 from "@/assets/svg/BeautifullyDesign/Super30.svg";
+import Adipurush from "@/assets/images/Adipurush.png";
+import Jawan from "@/assets/images/Jawan.png";
+import Super30 from "@/assets/images/Super30.png";
 
 import EngageUser from "@/assets/svg/EngageUser.svg";
 import {
@@ -98,7 +98,11 @@ const BeautifullyDesigned = () => {
                     className={`${basis} py-20 select-none`}
                   >
                     <div className="relative">
-                      <Image src={item.img} alt={item.name} className="w-50 lg:w-auto" />
+                      <Image
+                        src={item.img}
+                        alt={item.name}
+                        className="w-50 lg:w-auto"
+                      />
                     </div>
                   </CarouselItem>
                 ))}

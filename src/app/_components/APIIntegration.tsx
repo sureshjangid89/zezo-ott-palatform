@@ -298,7 +298,7 @@ const APIIntegration = () => {
                     <span className="absolute tracking-[0.2em] rotate-90 bottom-60 leading-0 w-full -left-1/2 -translate-x-15 text-lg before:content-[''] before:w-full before:absolute before:-left-[calc(50%+20px)] before:-translate-x-1/2 before:top-1/2  before:-translate-y-1/2 before:h-[1px] before:bg-white before:rounded-full"></span>
                     <Image src={ANDROID} alt="ANDROID" />
                   </div>
-                  <div className="border-t border-r border-b me-15 rounded-xs w-fit relative -mt-[20%] z-0">
+                  <div className="border-t 2xl:border-l border-r border-b me-15 rounded-xs w-fit relative -mt-[20%] z-0">
                     <Image src={EpisodesScreen} alt="EpisodesScreen" />
                   </div>
                 </div>

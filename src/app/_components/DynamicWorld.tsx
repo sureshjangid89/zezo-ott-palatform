@@ -1,4 +1,4 @@
-import BUILTINOTTIMG from "@/assets/svg/BuildInOTTimg.svg";
+import BUILTINOTTIMG from "@/assets/images/BuildInOTTimg.png";
 import DYNAMICIMGBottom from "@/assets/svg/Exclusive/DYNAMICWORLDBottom.svg";
 import DYNAMICIMGBG from "@/assets/svg/Exclusive/DYNAMICWORLDNew.svg";
 import ExclusiveImgBottom from "@/assets/svg/Exclusive/ExclusiveImgBottom.svg";
