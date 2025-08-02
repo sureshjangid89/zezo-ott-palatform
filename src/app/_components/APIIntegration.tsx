@@ -334,12 +334,12 @@ const APIIntegration = () => {
         <CustomContainer className="pt-20 xl:pt-80 relative z-0">
           <div className="text-center">
             <div>
-              <div className="text-[20px] leading-6 md:text-[35px] xl:text-[63px] font-[700] md:leading-10 lg:leading-15 xl:leading-20">
+              <div className="text-[20px] leading-6 md:text-[35px] xl:text-[58px] font-[700] md:leading-10 lg:leading-15 xl:leading-20">
                 USER-FRIENDLY INTERFACE EXPERIENCE
                 <div
                   className="absolute top-0 left-0 w-full h-full -z-20"
                   style={{
-                    background: `radial-gradient(ellipse 40% 30% at 50% 20%, #00FF9950 0%, rgba(241, 109, 15, 0) 100%)`,
+                    background: `radial-gradient(ellipse 40% 20% at 50% 20%, #00FF9950 0%, rgba(241, 109, 15, 0) 100%)`,
                   }}
                 />
               </div>
