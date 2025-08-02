@@ -303,7 +303,7 @@ const APIIntegration = () => {
                 </div>
                 <div className="xl:absolute w-full top-1/4 left-0">
                   <div className="mx-3 lg:mx-8 2xl:mx-2">
-                    <div className="border z-10 mx-auto xl:ms-auto xl:me-15 rounded-xs w-fit relative">
+                    <div className="border z-10 mx-auto rounded-xs w-fit relative">
                       <span className="absolute tracking-[0.2em] -top-12 left-0 text-lg before:content-[''] before:w-full before:absolute before:-right-[calc(50%+20px)] before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
                         ANDROID
                       </span>
