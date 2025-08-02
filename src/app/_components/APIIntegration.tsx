@@ -296,14 +296,14 @@ const APIIntegration = () => {
               <div className="me-3 flex-grow border-t border-white/80"></div>
             </div>
             <div className="pt-20 lg:py-20 grid grid-cols-1 lg:grid-cols-2 relative w-full">
-              <div className="mx-auto lg:mt-20 lg:ml-35 self-center  z-20">
+              <div className="mx-auto pt-20 lg:py-0 lg:mt-20 lg:ml-35 self-center z-20 order-1 lg:order-0">
                 <Image
                   src={DownloadBubble}
                   className="w-[80%] mx-auto lg:mx-0 lg:w-auto"
                   alt="EpisodesScreen"
                 />
               </div>
-              <div className="pt-30 mx-auto space-y-20 lg:space-y-0 lg:py-0">
+              <div className="mx-auto space-y-20 lg:space-y-0 order-0 lg:order-1">
                 <div className="mx-3 lg:mx-8 xl:mx-2">
                   <div className="border mx-auto rounded-xs w-fit relative z-0">
                     <span className="absolute tracking-[0.2em] -top-12 right-1/6 text-lg before:content-[''] before:w-full before:absolute before:-right-[calc(50%+20px)] before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
