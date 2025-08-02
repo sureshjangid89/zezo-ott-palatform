@@ -12,6 +12,7 @@ const CustomContainer = ({
   margin = true,
   ...props
 }: CustomContainerProps) => {
+  // const removeBorders = "before commit";
   return (
     <div {...props} className={`${className}`}>
       <div className="max-w-[1440px] border-red-500 mx-auto">

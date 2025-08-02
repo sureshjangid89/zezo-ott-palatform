@@ -301,7 +301,7 @@ const APIIntegration = () => {
                     <Image src={IOS} alt="IOS" />
                   </div>
                 </div>
-                <div className="xl:absolute inset-0 top-1/4 right-0">
+                <div className="xl:absolute inset-0 top-1/4 right-1/4 translate-x-1/6">
                   <div className="mx-3 lg:mx-8 2xl:mx-2">
                     <div className="border z-10 mx-auto xl:ms-auto xl:me-15 rounded-xs w-fit relative">
                       <span className="absolute tracking-[0.2em] -top-12 left-0 text-lg before:content-[''] before:w-full before:absolute before:-right-[calc(50%+20px)] before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
