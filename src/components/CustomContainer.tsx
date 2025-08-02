@@ -13,8 +13,8 @@ const CustomContainer = ({
   ...props
 }: CustomContainerProps) => {
   return (
-    <div {...props} className={`border ${className}`}>
-      <div className="max-w-[1440px] border border-red-500 mx-auto">
+    <div {...props} className={`${className}`}>
+      <div className="max-w-[1440px] border-red-500 mx-auto">
         <div className={`${margin ? "mx-3 lg:mx-8 2xl:mx-2" : ""}`}>
           {children}
         </div>
