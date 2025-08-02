@@ -176,10 +176,10 @@ const APIIntegration = () => {
               <CarouselNext />
             </Carousel>
           </div>
-          <div className="pt-40 pb-20 xl:py-80 relative mx-3 lg:mx-8 2xl:mx-2">
+          <div className="pt-30 pb-20 xl:py-80 relative mx-3 lg:mx-8 2xl:mx-2">
             <div className="lg:p-2 border rounded-sm w-fit relative z-0">
               <div className="shadow-[0px_0px_100px_10px_#055835] w-fit">
-                <span className="absolute -top-8 md:-top-12 left-0 tracking-[0.2em] lg:text-lg before:content-[''] before:w-[300px] before:lg:absolute before:-right-40 before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
+                <span className="absolute -top-8 font-[500] md:-top-12 left-0 tracking-[0.2em] lg:text-lg before:content-[''] before:w-[300px] before:lg:absolute before:-right-40 before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
                   Smart TVS & Apple TV and Android TV
                 </span>
                 <Image src={AvengersEndgame} alt="Avengers Endgame" />
@@ -253,15 +253,19 @@ const APIIntegration = () => {
         </div>
       </CustomContainer>
       <CustomContainer>
-        <div className="py-10 relative space-y-5 lg:space-y-0">
-          <div className="border mt-2 lg:mt-0 rounded-xs w-fit relative z-0">
+        <div className="pb-10 lg:py-10 relative space-y-5 lg:space-y-0">
+          <div className="relative z-0">
             <span className="lg:absolute tracking-[0.2em] -top-12 left-0 text-xs lg:text-lg before:content-[''] before:w-full before:lg:absolute before:-right-[calc(50%+20px)] before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
               IPAD AND ANDROID TABLETS
             </span>
             {/* <span className="absolute tracking-[0.2em] rotate-90 top-1/2 leading-0 w-1/2 -right-55 text-lg before:content-[''] before:w-full before:absolute before:-left-[calc(50%+20px)] before:-translate-x-1/2 before:top-1/2  before:-translate-y-1/2 before:h-[1px] before:bg-white before:rounded-full">
               VERTICAL
             </span> */}
-            <Image src={IPADANDROID} alt="Ipad and Android" />
+            <Image
+              src={IPADANDROID}
+              className="border rounded-xs w-fit mt-2 lg:mt-0"
+              alt="Ipad and Android"
+            />
           </div>
           <div className="lg:absolute bottom-1/8 right-0 z-0">
             <span className="lg:absolute tracking-[0.2em] -top-12 right-0 text-xs lg:text-lg before:content-[''] before:w-full before:lg:absolute before:-left-[calc(50%+20px)] before:-translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
