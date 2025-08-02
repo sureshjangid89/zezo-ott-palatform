@@ -343,13 +343,13 @@ const APIIntegration = () => {
                   }}
                 />
               </div>
-              <div className="mt-4 md:mt-10 text-xs md:text-sm xl:text-lg leading-5 lg:px-30 lg:leading-6">
+              <div className="mt-4 text-xs md:text-sm xl:text-lg leading-5 lg:px-30 xl:leading-7">
                 DISCOVER A USER-FRIENDLY INTERFACE WITH INTUITIVE NAVIGATION,
                 PERSONALIZED RECOMMENDATIONS, AND EASY-TO-USE SEARCH
                 FUNCTIONALITY, ENSURING A SEAMLESS AND ENJOYABLE VIEWING
                 EXPERIENCE.
               </div>
-              <div className="text-lg mt-20 tracking-[0.6em]">P L A Y E R</div>
+              <div className="text-lg mt-14 xl:mt-20 tracking-[0.6em]">P L A Y E R</div>
               <div className="mt-10 w-full z-0 relative">
                 <div className="tracking-[0.2em] text-xs lg:text-lg">
                   MOBILE
