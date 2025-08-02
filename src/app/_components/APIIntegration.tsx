@@ -187,7 +187,7 @@ const APIIntegration = () => {
             </div>
             <div className="relative z-0">
               <div className="w-full relative z-0">
-                <div className="py-10 xl:py-0 xl:absolute xl:-top-1/2 xl:translate-y-1/3 xl:right-40 text-lg">
+                <div className="py-10 xl:py-0 xl:absolute xl:-top-1/2  xl:translate-x-1/2 2xl:translate-x-1 xl:translate-y-1/2 right-1/8 2xl:right-1/6 text-lg">
                   <div>
                     <div className="text-[#00ff99] text-sm lg:text-md">
                       TV CONNECTION SUCCESSFUL
@@ -216,7 +216,7 @@ const APIIntegration = () => {
                 <Image
                   src={ZombieReddy}
                   alt="Zombie Reddy"
-                  className="xl:-mt-[10%] xl:ml-[25%] z-10 border rounded-sm xl:p-2"
+                  className="xl:-mt-[10%] mx-auto xl:mx-0 xl:ml-[25%] z-10 border rounded-sm xl:p-2"
                 />
               </div>
               <div className="md:absolute mt-6 mx-auto xl:mt-0 xl:mx-0 bottom-0 left-15 z-10 grid place-items-center border space-y-8 bg-black w-fit py-8 px-2">
@@ -319,7 +319,7 @@ const APIIntegration = () => {
                       <Image src={ANDROID} alt="ANDROID" />
                     </div>
                   </div>
-                  <div className="hidden xl:block border-t border-l lg:border-l-0 xl:border-l border-r border-b lg:me-15 rounded-xs w-fit relative lg:-mt-[20%] z-0">
+                  <div className="hidden xl:block border-t border-l lg:border-l-0 2xl:border-l border-r border-b lg:me-15 rounded-xs w-fit relative lg:-mt-[20%] z-0">
                     <Image src={EpisodesScreen} alt="EpisodesScreen" />
                   </div>
                 </div>
@@ -330,7 +330,7 @@ const APIIntegration = () => {
         <CustomContainer className="pt-20 xl:pt-80 relative z-0">
           <div className="text-center">
             <div>
-              <div className="text-[20px] leading-6 md:text-[35px] lg:text-[63px] font-[700] md:leading-10 lg:leading-15 xl:leading-20">
+              <div className="text-[20px] leading-6 md:text-[35px] xl:text-[63px] font-[700] md:leading-10 lg:leading-15 xl:leading-20">
                 USER-FRIENDLY INTERFACE EXPERIENCE
                 <div
                   className="absolute top-0 left-0 w-full h-full -z-20"
@@ -339,7 +339,7 @@ const APIIntegration = () => {
                   }}
                 />
               </div>
-              <div className="mt-4 font-[200] md:mt-10 text-xs lg:text-md leading-5 lg:px-30 lg:leading-8">
+              <div className="mt-4 md:mt-10 text-xs md:text-sm xl:text-lg leading-5 lg:px-30 lg:leading-6">
                 DISCOVER A USER-FRIENDLY INTERFACE WITH INTUITIVE NAVIGATION,
                 PERSONALIZED RECOMMENDATIONS, AND EASY-TO-USE SEARCH
                 FUNCTIONALITY, ENSURING A SEAMLESS AND ENJOYABLE VIEWING
@@ -385,14 +385,14 @@ const APIIntegration = () => {
                 <Image src={APPLETV} className="mx-auto border" alt="APPLETV" />
               </div>
             </div>
-            <div className="mt-10 text-xs lg:text-md lg:px-30 font-[200] md:font-[400] leading-4">
+            <div className="mt-10 text-xs xl:text-lg lg:px-30 font-[200] md:font-[400] leading-4 lg:leading-6">
               <span className="text-[#00FF99]">AT ZEZO</span>, WE ARE COMMITTED
-              TO HELPING YOU CREATE A POWERFUL, USER-FRIENDLY, AND <br />
+              TO HELPING YOU CREATE A POWERFUL, USER-FRIENDLY, AND{" "}
               <span className="text-[#00FF99]">
                 REVENUE-GENERATING OTT PLATFORM
               </span>
               . PARTNER WITH US AND UNLOCK THE FULL POTENTIAL OF YOUR DIGITAL
-              CONTENT. <br /> ELEVATE YOUR STREAMING EXPERIENCE WITH{" "}
+              CONTENT. ELEVATE YOUR STREAMING EXPERIENCE WITH{" "}
               <span className="text-[#00FF99]">ZEZO</span> TODAY!
             </div>
             <Image
