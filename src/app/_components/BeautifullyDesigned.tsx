@@ -68,7 +68,7 @@ const CarouselData = [
 ];
 
 const BeautifullyDesigned = () => {
-  const basis = "grid justify-center sm:basis-1/2 md:basis-1/3 lg:basis-1/6";
+  const basis = "grid justify-center basis-1/3 lg:basis-1/6";
 
   return (
     <div
@@ -90,7 +90,7 @@ const BeautifullyDesigned = () => {
               className="mx-auto"
               alt="Custom Features"
             />
-            <Carousel className="absolute top-1/2 -translate-y-1/20 lg:top-1/2 left-0 z-10">
+            <Carousel className="absolute bottom-1/6 translate-y-1/5 lg:translate-y-1/8 left-0 z-10">
               <CarouselContent className="lg:pr-[15%]">
                 {CarouselData.map((item, index) => (
                   <CarouselItem
@@ -98,11 +98,7 @@ const BeautifullyDesigned = () => {
                     className={`${basis} py-20 select-none`}
                   >
                     <div className="relative">
-                      <Image
-                        src={item.img}
-                        alt={item.name}
-                        className="w-50 lg:w-auto"
-                      />
+                      <Image src={item.img} alt={item.name} className="" />
                     </div>
                   </CarouselItem>
                 ))}
