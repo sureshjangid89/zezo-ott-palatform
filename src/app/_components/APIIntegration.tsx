@@ -375,7 +375,7 @@ const APIIntegration = () => {
             <Image
               src={TextIcons}
               width={400}
-              className="mx-auto my-10"
+              className="mx-auto mt-10"
               alt="About Project Text Icons"
             />
           </div>
