@@ -1,3 +1,7 @@
+import ZombieReddy from "@/assets/images/ZombieReddy.jpg";
+import TextIcons from "@/assets/svg/AboutImgTextIcons.svg";
+import AdminDarshoo from "@/assets/svg/AdminDarshoo.svg";
+import ANDROIDTV from "@/assets/svg/ANDROIDTV.svg";
 import APIIntegrationBG from "@/assets/svg/ApiIntegration/APIIntegrationBG.svg";
 import ChennaiCentral from "@/assets/svg/ApiIntegration/ChennaiCentral.svg";
 import Conan from "@/assets/svg/ApiIntegration/Conan.svg";
@@ -5,14 +9,21 @@ import HeyRam from "@/assets/svg/ApiIntegration/HeyRam.svg";
 import LeagueOfGods from "@/assets/svg/ApiIntegration/LeagueOfGods.svg";
 import Nezha from "@/assets/svg/ApiIntegration/Nezha.svg";
 import SevenSwords from "@/assets/svg/ApiIntegration/SevenSwords.svg";
+import APPLETV from "@/assets/svg/APPLETV.svg";
 import AvengersEndgame from "@/assets/svg/AvengersEndgame.svg";
 import ChooseThePlan from "@/assets/svg/ChooseThePlan.svg";
+import FOOTER from "@/assets/svg/Footer.svg";
+import IOSAndAndroidBG from "@/assets/svg/IOSAndAndroidBG.svg";
+import ANDROID from "@/assets/svg/IosAndroid/ANDROID.svg";
+import DownloadBubble from "@/assets/svg/IosAndroid/DownloadBubble.svg";
+import EpisodesScreen from "@/assets/svg/IosAndroid/EpisodesScreen.svg";
+import IOS from "@/assets/svg/IosAndroid/IOS.svg";
+import IPADANDROID from "@/assets/svg/IpadAndroid.svg";
+import MOBILE from "@/assets/svg/MOBILE.svg";
 import MultiMedia from "@/assets/svg/MultiMedia.svg";
 import ZEZOLOGO from "@/assets/svg/ZEZOLOGO.svg";
 import QR from "@/assets/svg/zezotvQR.svg";
-import ZombieReddy from "@/assets/svg/ZombieReddy.svg";
 import CustomContainer from "@/components/CustomContainer";
-import IPADANDROID from "@/assets/svg/IpadAndroid.svg";
 import {
   Carousel,
   CarouselContent,
@@ -233,18 +244,144 @@ const APIIntegration = () => {
         </div>
       </CustomContainer>
       <CustomContainer>
-        <div className="py-10">
+        <div className="py-10 relative">
           <div className="border rounded-xs w-fit relative z-0">
             <span className="absolute tracking-[0.2em] -top-12 left-0 text-lg before:content-[''] before:w-full before:absolute before:-right-[calc(50%+20px)] before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
               IPAD AND ANDROID TABLETS
             </span>
-            <span className="absolute tracking-[0.2em] rotate-90 -right-20 text-lg before:content-[''] before:w-full before:absolute before:-right-[calc(50%+20px)] before:translate-x-1/2 before:top-1/2  before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
+            <span className="absolute tracking-[0.2em] rotate-90 top-1/2 leading-0 w-1/2 -right-55 text-lg before:content-[''] before:w-full before:absolute before:-left-[calc(50%+20px)] before:-translate-x-1/2 before:top-1/2  before:-translate-y-1/2 before:h-[1px] before:bg-white before:rounded-full">
               VERTICAL
             </span>
             <Image src={IPADANDROID} alt="Ipad and Android" />
           </div>
+          <div className="absolute bottom-1/8 right-0 border rounded-xs w-fit z-0">
+            <span className="absolute tracking-[0.2em] -top-12 right-0 text-lg before:content-[''] before:w-full before:absolute before:-left-[calc(50%+20px)] before:-translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
+              LANDSCAPE
+            </span>
+            <Image src={AdminDarshoo} alt="Darshoo Admin Panel" />
+          </div>
         </div>
       </CustomContainer>
+      <div
+        className="w-full bg-no-repeat"
+        style={{
+          backgroundImage: `url(${IOSAndAndroidBG.src})`,
+          backgroundSize: "100%, 100%",
+        }}
+      >
+        <CustomContainer margin={false} className="z-10 relative">
+          <div className="py-20">
+            <div className="flex items-center justify-center w-full text-white tracking-widest">
+              <div className="flex-grow border-t border-white/80"></div>
+              <span className="px-4 text-lg uppercase tracking-[0.2em]">
+                iOS and Android Mobile
+              </span>
+              <div className="flex-grow border-t border-white/80"></div>
+            </div>
+            <div className="py-20 grid grid-cols-2 relative w-full">
+              <div className="mt-20 ml-35 self-center">
+                <Image src={DownloadBubble} alt="EpisodesScreen" />
+              </div>
+              <div>
+                <div className="border ms-auto me-15 rounded-xs w-fit relative z-0">
+                  <span className="absolute tracking-[0.2em] -top-12 right-1/6 text-lg before:content-[''] before:w-full before:absolute before:-right-[calc(50%+20px)] before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
+                    iOS
+                  </span>
+                  <span className="absolute tracking-[0.2em] rotate-90 top-1/2 leading-0 w-1/2 -right-1/3 text-lg before:content-[''] before:w-full before:absolute before:-left-[calc(50%+20px)] before:-translate-x-1/2 before:top-1/2  before:-translate-y-1/2 before:h-[1px] before:bg-white before:rounded-full"></span>
+                  <Image src={IOS} alt="IOS" />
+                </div>
+                <div className="absolute inset-0 top-1/4 right-1/4">
+                  <div className="border z-10 ms-auto me-15 rounded-xs w-fit relative">
+                    <span className="absolute tracking-[0.2em] -top-12 left-0 text-lg before:content-[''] before:w-full before:absolute before:-right-[calc(50%+20px)] before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
+                      ANDROID
+                    </span>
+                    <span className="absolute tracking-[0.2em] rotate-90 bottom-60 leading-0 w-full -left-1/2 -translate-x-15 text-lg before:content-[''] before:w-full before:absolute before:-left-[calc(50%+20px)] before:-translate-x-1/2 before:top-1/2  before:-translate-y-1/2 before:h-[1px] before:bg-white before:rounded-full"></span>
+                    <Image src={ANDROID} alt="ANDROID" />
+                  </div>
+                  <div className="border-t border-r border-b me-15 rounded-xs w-fit relative -mt-[20%] z-0">
+                    <Image src={EpisodesScreen} alt="EpisodesScreen" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </CustomContainer>
+        <CustomContainer className="pt-80 relative z-0">
+          <div className="text-center">
+            <div>
+              <div className="text-[63px] font-[700]">
+                USER-FRIENDLY INTERFACE EXPERIENCE
+                <div
+                  className="absolute top-0 left-0 w-full h-full -z-20"
+                  style={{
+                    background: `radial-gradient(ellipse 40% 30% at 50% 30%, #00FF9950 0%, rgba(241, 109, 15, 0) 100%)`,
+                  }}
+                />
+              </div>
+              <div className="mt-10 px-30 leading-8">
+                DISCOVER A USER-FRIENDLY INTERFACE WITH INTUITIVE NAVIGATION,
+                PERSONALIZED RECOMMENDATIONS, AND EASY-TO-USE SEARCH
+                FUNCTIONALITY, ENSURING A SEAMLESS AND ENJOYABLE VIEWING
+                EXPERIENCE.
+              </div>
+              <div className="text-lg mt-20 tracking-[0.6em]">P L A Y E R</div>
+              <div className="mt-10 w-full z-0 relative">
+                <div className="tracking-[0.2em]">MOBILE</div>
+                <Image
+                  src={MOBILE}
+                  className="mx-auto border mt-5"
+                  alt="MOBILE"
+                />
+              </div>
+              <div className="flex justify-between gap-4 relative -mt-[2%] -z-10">
+                <div className="relative">
+                  <span className="absolute tracking-[0.2em] -top-12 left-1/4 text-lg before:content-[''] before:w-full before:absolute before:-left-[calc(50%+20px)] before:-translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
+                    SMART TV
+                  </span>
+                  <Image
+                    className="h-full bg-black border"
+                    src={EpisodesScreen}
+                    alt="EpisodesScreen"
+                  />
+                </div>
+                <div className="relative">
+                  <span className="absolute tracking-[0.2em] -top-12 right-1/4 text-lg before:content-[''] before:w-full before:absolute before:-right-[calc(50%+20px)] before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
+                    ANDROID TV
+                  </span>
+                  <Image
+                    className="h-full bg-black border"
+                    src={ANDROIDTV}
+                    alt="ANDROID"
+                  />
+                </div>
+              </div>
+              <div className="w-full relative -mt-[1%] -z-20">
+                <span className="absolute tracking-[0.2em] rotate-90 top-1/4 leading-0 w-1/2 right-10 text-lg before:content-[''] before:w-1/4 before:absolute before:right-5 before:-translate-x-1/2 before:top-1/2 before:h-[1px] before:bg-white before:rounded-full">
+                  APPLE TV
+                </span>
+                <Image src={APPLETV} className="mx-auto border" alt="APPLETV" />
+              </div>
+            </div>
+            <div className="mt-10 px-30 leading-8">
+              <span className="text-[#00FF99]">AT ZEZO</span>, WE ARE COMMITTED
+              TO HELPING YOU CREATE A POWERFUL, USER-FRIENDLY, AND <br />
+              <span className="text-[#00FF99]">
+                REVENUE-GENERATING OTT PLATFORM
+              </span>
+              . PARTNER WITH US AND UNLOCK THE FULL POTENTIAL OF YOUR DIGITAL
+              CONTENT. <br /> ELEVATE YOUR STREAMING EXPERIENCE WITH{" "}
+              <span className="text-[#00FF99]">ZEZO</span> TODAY!
+            </div>
+            <Image
+              src={TextIcons}
+              width={400}
+              className="mx-auto my-10"
+              alt="About Project Text Icons"
+            />
+          </div>
+        </CustomContainer>
+      </div>
+      <Image className="w-full" src={FOOTER} alt="FOOTER" />
     </div>
   );
 };
