@@ -1,5 +1,5 @@
-import TextIcons from "@/assets/svg/AboutImgTextIcons.svg";
 import AboutImg from "@/assets/images/AboutProjectImg.png";
+import TextIcons from "@/assets/svg/AboutImgTextIcons.svg";
 import CustomContainer from "@/components/CustomContainer";
 import Image from "next/image";
 
@@ -18,20 +18,20 @@ const About = () => {
           <h1 className="header-one text-primary-kolar">ABOUT THE PROJECT</h1>
           <div className="mt-3 lg:mt-5 space-y-1 lg:space-y-0">
             <p className="text-left lg:text-center font-[300]">
-              <span className="font-[700]">ZEZO</span> is an innovative Indian VOD (Video-on-Demand) platform that
-              boasts an extensive library of{" "}
+              <span className="font-[700]">ZEZO</span> is an innovative Indian
+              VOD (Video-on-Demand) platform that boasts an extensive library of{" "}
               <span className="font-[700]">India-centric</span> content.
             </p>
-            <p className="text-left lg:text-center">
+            <p className="text-left lg:text-center font-[300]">
               With its availability on{" "}
               <span className="font-[700]">
                 iOS and Android smartphones and tablets, web browsers, Apple TV,
                 Android TV, and Smart TVs.{" "}
               </span>
             </p>
-            <p className="text-left lg:text-center">
-              <span className="text-primary-light-kolar font-[700]">ZEZO</span>{" "}
-              provides an immersive and enriching viewing experience.
+            <p className="text-left lg:text-center font-[300]">
+              <span className="text-[#005f37] font-[900]">ZEZO</span> provides
+              an immersive and enriching viewing experience.
             </p>
           </div>
         </div>

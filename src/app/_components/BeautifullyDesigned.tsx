@@ -1,4 +1,4 @@
-import CustomFeatures from "@/assets/images/CustomFeatures.png";
+import CustomFeatures from "@/assets/images/CustomFeaturesLatest.png";
 import DogInFeatures from "@/assets/svg/DogInFeatures.svg";
 import CustomContainer from "@/components/CustomContainer";
 

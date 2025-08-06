@@ -4,14 +4,14 @@
 <rect x="15" y="13" width="128" height="51.4709" fill="url(#pattern0_2578_3227)"/>
 </mask>
 <g mask="url(#mask0_2578_3227)">
-<rect x="15" y="13" width="128" height="51.4709" fill="#00FF99"/>
-<rect x="15" y="13" width="128" height="51.4709" fill="#00FF99"/>
+<rect x="15" y="13" width="128" height="51.4709" fill="#006F42"/>
+<rect x="15" y="13" width="128" height="51.4709" fill="#006F42"/>
 </g>
 </g>
 <rect x="1" y="1" width="157" height="76" rx="10" stroke="white" stroke-width="2"/>
 <rect x="68" y="183" width="23" height="46" rx="2" stroke="white" stroke-width="2"/>
 <rect x="44" y="97" width="72" height="2" rx="1" fill="white"/>
-<circle cx="80" cy="117" r="4" fill="#00FF99"/>
+<circle cx="80" cy="117" r="4" fill="#006F42"/>
 <circle cx="80" cy="133" r="3" fill="white"/>
 <circle cx="79.5" cy="196.5" r="5.5" stroke="white" stroke-width="2"/>
 <circle cx="80" cy="146" r="2" fill="white"/>

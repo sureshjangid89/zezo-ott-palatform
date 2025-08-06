@@ -190,9 +190,9 @@ const APIIntegration = () => {
             </div>
             <div className="relative z-0">
               <div className="w-full relative z-0">
-                <div className="py-10 xl:py-0 xl:absolute xl:-top-1/2  xl:translate-x-1/2 2xl:translate-x-1 xl:translate-y-1/2 right-1/8 2xl:right-1/6 text-lg">
+                <div className="py-10 xl:py-0 xl:absolute xl:-top-1/2  xl:translate-x-1/2 2xl:translate-x-1 xl:translate-y-1/2 right-1/5 2xl:right-1/6 text-lg">
                   <div>
-                    <div className="text-[#00ff99] text-sm lg:text-md">
+                    <div className="text-[#006F42] font-[500] text-sm lg:text-lg">
                       TV CONNECTION SUCCESSFUL
                     </div>
                     <div className="grid place-items-center w-full rounded-sm pt-4">
@@ -233,7 +233,7 @@ const APIIntegration = () => {
                 />
                 <div className="leading-5">
                   Go to{" "}
-                  <a className="text-[#00D27F]" href="https://zezosoft.com/">
+                  <a className="text-[#006F42]" href="https://zezosoft.com/">
                     zezo.com/TV
                   </a>
                   <br /> from your device
@@ -299,10 +299,14 @@ const APIIntegration = () => {
               <div className="me-3 flex-grow border-t border-white/80"></div>
             </div>
             <div className="pt-20 lg:py-20 grid grid-cols-1 lg:grid-cols-2 relative w-full">
-              <div className="mx-auto pt-20 lg:py-0 lg:mt-20 lg:ml-35 self-center z-20 order-1 lg:order-0">
+              <div className="lg:ml-10 pt-20 lg:py-0 self-center z-20 order-1 lg:order-0">
+                <div className="xl:ml-10 xl:text-lg font-[700] leading-5 mb-5 text-center lg:text-left uppercase w-fit grid xl:place-items-center">
+                  <span>We Support</span>
+                  <span>All the Platform</span>
+                </div>
                 <Image
                   src={DownloadBubble}
-                  className="w-[80%] mx-auto lg:mx-0 lg:w-auto"
+                  className="w-auto lg:w-[40%] mx-auto lg:mx-0 xl:w-auto"
                   alt="EpisodesScreen"
                 />
               </div>
@@ -395,14 +399,14 @@ const APIIntegration = () => {
               </div>
             </div>
             <div className="mt-10 text-xs xl:text-lg lg:px-30 font-[300] md:font-[400] leading-4 lg:leading-6">
-              <span className="text-[#00FF99]">AT ZEZO</span>, WE ARE COMMITTED
+              <span className="text-[#006F42]">AT ZEZO</span>, WE ARE COMMITTED
               TO HELPING YOU CREATE A POWERFUL, USER-FRIENDLY, AND{" "}
-              <span className="text-[#00FF99]">
+              <span className="text-[#006F42]">
                 REVENUE-GENERATING OTT PLATFORM
               </span>
               . PARTNER WITH US AND UNLOCK THE FULL POTENTIAL OF YOUR DIGITAL
               CONTENT. ELEVATE YOUR STREAMING EXPERIENCE WITH{" "}
-              <span className="text-[#00FF99]">ZEZO</span> TODAY!
+              <span className="text-[#006F42]">ZEZO</span> TODAY!
             </div>
             <Image
               src={TextIcons}

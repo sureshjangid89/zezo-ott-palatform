@@ -40,8 +40,8 @@ const DynamicWorld = () => {
           className="hidden lg:block w-full"
           alt="Exclusive"
         />
-        <div className="absolute inset-0 hidden lg:block w-full -translate-y-0 md:-translate-y-1/54 lg:-translate-y-1/10">
-          <Image src={ExclusiveImgTop} className="w-full" alt="Exclusive" />
+        <div className="absolute inset-0 top-[3px] 2xl:top-[4px] hidden lg:block w-full -translate-y-0 md:-translate-y-1/54 lg:-translate-y-1/9">
+          <Image src={ExclusiveImgTop} draggable={false} className="w-full" alt="Exclusive" />
         </div>
         <CustomContainer className="relative bg-[#005935] lg:bg-transparent lg:absolute z-50 inset-0">
           <div className="grid lg:flex justify-between gap-4 pt-5 lg:pt-10">

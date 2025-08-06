@@ -1,7 +1,8 @@
-import Bhaukaal from "@/assets/svg/Features/Bhaukaal.svg";
-import Custody from "@/assets/svg/Features/Custody.svg";
+import DragDrop from "@/assets/svg/Features/DragDrop.svg";
+import ProfileName from "@/assets/svg/Features/ProfileName.svg";
+import Subtitles from "@/assets/svg/Features/Subtitles.svg";
+import RoleName from "@/assets/svg/Features/RoleName.svg";
 import FeaturesBG from "@/assets/svg/Features/FeaturesBG.svg";
-import Mulan from "@/assets/svg/Features/Mulan.svg";
 import CustomContainer from "@/components/CustomContainer";
 import {
   Carousel,
@@ -14,28 +15,20 @@ import Image from "next/image";
 
 const CarouselData = [
   {
-    name: "Bhaukaal",
-    img: Bhaukaal,
+    name: "DragDrop",
+    img: DragDrop,
   },
   {
-    name: "Custody",
-    img: Custody,
+    name: "RoleName",
+    img: RoleName,
   },
   {
-    name: "Mulan",
-    img: Mulan,
+    name: "ProfileName",
+    img: ProfileName,
   },
   {
-    name: "Bhaukaal",
-    img: Bhaukaal,
-  },
-  {
-    name: "Custody",
-    img: Custody,
-  },
-  {
-    name: "Mulan",
-    img: Mulan,
+    name: "Subtitles",
+    img: Subtitles,
   },
 ];
 
@@ -54,15 +47,27 @@ const Features = () => {
         />
 
         <div className="header-one my-8 lg:my-10 pt-5 md:pt-10">Features</div>
-        <p className="font-[700] text-left md:text-center">Multiple Monetization Models:</p>
-        <p className="text-left md:text-center">
-          SVOD{" "}
-          <span className="font-[700]">(Subscription Video on Demand),</span>{" "}
-          TVOD{" "}
-          <span className="font-[700]">(Transactional Video on Demand),</span>{" "}
-          AVOD <span className="font-[700]">(Advertising Video on Demand)</span>{" "}
-          Personalized Ad Network.
+        <p className="font-[700] text-left md:text-center">
+          Multiple Monetization Models:
         </p>
+        <div className="flex justify-between gap-6 mt-2">
+          <p className="text-left md:text-center">
+            SVOD
+            <br />
+            <span className="font-[700]">(Subscription Video on Demand)</span>
+          </p>
+          <p className="text-left md:text-center">
+            TVOD
+            <br />
+            <span className="font-[700]">(Transactional Video on Demand)</span>
+          </p>
+          <p className="text-left md:text-center">
+            AVOD
+            <br />
+            <span className="font-[700]">(Advertising Video on Demand)</span>
+          </p>
+        </div>
+        <div className="text-xs mt-10">Personalized Ad Network.</div>
       </div>
       <div
         className="relative bg-no-repeat bg-center bg-contain"
@@ -95,7 +100,7 @@ const Features = () => {
               >
                 <div className="relative">
                   <Image src={item.img} alt={item.name} />
-                  <span className="font-[700] text-[100px] lg:text-[184px] absolute -left-8 inset-y-full leading-0">
+                  <span className="font-[700] text-[100px] lg:text-[184px] absolute -left-8 inset-y-full leading-0 drop-shadow-[0_8px_6px_rgba(0,0,0,0.6)]">
                     {index + 1}
                   </span>
                 </div>
