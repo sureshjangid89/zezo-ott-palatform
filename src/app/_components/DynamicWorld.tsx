@@ -24,7 +24,7 @@ const DynamicWorld = () => {
     >
       <CustomContainer>
         <div className="subheader-one">
-          <p className="2xl:px-50 py-15 lg:px-30 lg:py-30 font-[200]">
+          <p className="2xl:px-50 py-15 lg:px-30 lg:py-30 font-[300]">
             Discover the <span className="font-[700]">Zezo</span> advantage in
             OTT app development. Our comprehensive suite of features empowers
             you to succeed in the{" "}
@@ -49,7 +49,7 @@ const DynamicWorld = () => {
               <div className="text-[20px] md:text-[35px] font-[700] leading-8 md:leading-11">
                 Extract Unlimited Revenue With Built-In Monetization Models
               </div>
-              <p className="text-sm md:text-md mt-2 md:mt-4">
+              <p className="text-sm md:text-lg mt-2 md:mt-4">
                 Monetize your content through a combinations of revenue
                 generations mechanisms across Web, Motile & TV
               </p>
@@ -59,42 +59,50 @@ const DynamicWorld = () => {
                     Subscription Video on Demand (SVOD)
                   </AccordionTrigger>
                   <AccordionContent>
-                    Where audiences pay a recurring subscription fee to accesses
-                    your content. Create Daily, Monthly, Quarterly, Yearly
-                    packages and more, and choose number of devices, Ad dislays
-                    and more!
+                    Charge users a recurring fee (daily, monthly, yearly) to
+                    access unlimited premium content. Ideal for loyal audiences
+                    and steady revenue.
                   </AccordionContent>
                 </AccordionItem>
                 <AccordionItem value="item-2">
-                  <AccordionTrigger>Pay-per View/Rent (TVOD)</AccordionTrigger>
+                  <AccordionTrigger>
+                    Pay-per-View / Transactional VOD (TVOD)
+                  </AccordionTrigger>
                   <AccordionContent>
-                    Yes. It adheres to the WAI-ARIA design pattern.
+                    Let users rent or buy individual content like movies or
+                    events. Great for exclusive releases and one-time revenue.
                   </AccordionContent>
                 </AccordionItem>
                 <AccordionItem value="item-3">
                   <AccordionTrigger>
-                    VAST Base In-Video Ads (AVOD)
+                    Ad-Based Video on Demand (AVOD)
                   </AccordionTrigger>
                   <AccordionContent>
-                    Yes. It adheres to the WAI-ARIA design pattern.
+                    Offer free content supported by in-video ads (pre-roll,
+                    mid-roll). Monetize every view without charging users.
                   </AccordionContent>
                 </AccordionItem>
                 <AccordionItem value="item-4">
-                  <AccordionTrigger>Display Ads (AdMob)</AccordionTrigger>
+                  <AccordionTrigger>
+                    Display Ads (AdMob & Custom)
+                  </AccordionTrigger>
                   <AccordionContent>
-                    Yes. It adheres to the WAI-ARIA design pattern.
+                    Earn revenue through banner ads placed across your app or
+                    website. Passive income through impressions and clicks.
                   </AccordionContent>
                 </AccordionItem>
                 <AccordionItem value="item-5">
                   <AccordionTrigger>Custom Display Ads</AccordionTrigger>
                   <AccordionContent>
-                    Yes. It adheres to the WAI-ARIA design pattern.
+                    Place brand-specific banners or sponsor promotions within
+                    the platform for high-impact visibility and earnings.
                   </AccordionContent>
                 </AccordionItem>
                 <AccordionItem value="item-6">
-                  <AccordionTrigger>Tips/Donations</AccordionTrigger>
+                  <AccordionTrigger>Tips & Donations</AccordionTrigger>
                   <AccordionContent>
-                    Yes. It adheres to the WAI-ARIA design pattern.
+                    Enable fans to support creators directly through tips or
+                    contributions. Best for creators with a loyal community.
                   </AccordionContent>
                 </AccordionItem>
               </Accordion>

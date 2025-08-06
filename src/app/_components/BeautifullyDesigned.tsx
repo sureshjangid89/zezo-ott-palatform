@@ -76,8 +76,8 @@ const BeautifullyDesigned = () => {
       style={{ backgroundImage: `url(${EngageUser.src})` }}
     >
       <CustomContainer margin={false}>
-        <div className="md:text-lg md:text-center">
-          <p className="md:px-20 mx-3 lg:mx-8 2xl:mx-2 py-5 lg:py-10 font-[200]">
+        <div className="text-sm xl:text-lg md:text-center uppercase">
+          <p className="lg:px-35 mx-3 lg:mx-8 2xl:mx-2 py-5 lg:py-10 font-[300]">
             Engage users with{" "}
             <span className="font-[700]">beautifully designed</span>,
             feature-rich mobile apps.Unlock{" "}

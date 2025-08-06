@@ -99,7 +99,7 @@ const APIIntegration = () => {
       <CustomContainer>
         <div className="subheader-one mt-6 md:mt-10">
           <div className="text-lg lg:text-xl font-[700]">API Integration:</div>
-          <div className="mt-3 lg:mt-5 font-[200] text-left md:text-center space-y-2 md:space-y-0">
+          <div className="mt-3 lg:mt-5 font-[300] text-left md:text-center space-y-2 md:space-y-0">
             <p>
               <span className="font-[700]">Payment Gateway Integration</span> :
               Safely accept payments for{" "}
@@ -140,7 +140,7 @@ const APIIntegration = () => {
             <div className="text-xl lg:text-2xl">
               MULTI - DEVICE AVAILABILITY
             </div>
-            <div className="mt-3 font-[200] lg:mt-5 text-left md:text-center space-y-2 md:space-y-0">
+            <div className="mt-3 font-[300] lg:mt-5 text-left md:text-center space-y-2 md:space-y-0">
               <p className="px-0 md:px-30">
                 ENJOY <span className="font-[700]">ZEZO</span> ON IOS AND{" "}
                 <span className="font-[700]">ANDROID PHONES</span> AND{" "}
@@ -156,6 +156,9 @@ const APIIntegration = () => {
           <div className="py-10 relative h-fit">
             <Image src={MultiMedia} alt="Multi Media" className="shadow-lg" />
             <Carousel className="absolute bottom-0 translate-y-1/6 z-10">
+              <span className="absolute sm:text-lg left-1/9 top-1/6 md:top-1/10 font-[600]">
+                Continue Watching
+              </span>
               <CarouselContent className="pl-[10%]">
                 {CarouselData.map((item, index) => (
                   <CarouselItem
@@ -391,7 +394,7 @@ const APIIntegration = () => {
                 <Image src={APPLETV} className="mx-auto border" alt="APPLETV" />
               </div>
             </div>
-            <div className="mt-10 text-xs xl:text-lg lg:px-30 font-[200] md:font-[400] leading-4 lg:leading-6">
+            <div className="mt-10 text-xs xl:text-lg lg:px-30 font-[300] md:font-[400] leading-4 lg:leading-6">
               <span className="text-[#00FF99]">AT ZEZO</span>, WE ARE COMMITTED
               TO HELPING YOU CREATE A POWERFUL, USER-FRIENDLY, AND{" "}
               <span className="text-[#00FF99]">
