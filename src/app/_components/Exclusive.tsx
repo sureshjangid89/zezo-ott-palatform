@@ -18,13 +18,17 @@ import CATCHUP from "@/assets/svg/Exclusive/new/CATCHUPImg.svg";
 import HYBRID from "@/assets/svg/Exclusive/new/HYBRIDImg.svg";
 import SVOD from "@/assets/svg/Exclusive/new/SVOD.svg";
 import SVODp from "@/assets/svg/Exclusive/new/SVODImg.svg";
+import SVODpLeft from "@/assets/svg/Exclusive/new/SVODpOverlayLeft.svg";
+import SVODpRight from "@/assets/svg/Exclusive/new/SVODpOverlayRight.svg";
 import TVOD from "@/assets/svg/Exclusive/new/TVODImg.svg";
+import { CircleDot, TicketPercent } from "lucide-react";
 import DynamicWorld from "./DynamicWorld";
 
 const data = [
   {
     name: "SVOD",
     img: SVOD,
+    SVOD: true,
   },
   {
     name: "AVOD",
@@ -53,7 +57,7 @@ const data = [
 ];
 
 const Exclusive = () => {
-  const basis = "grid justify-center sm:basis-1/2 md:basis-1/3 lg:basis-1/5";
+  const basis = "grid justify-center sm:basis-1/2 md:basis-1/3 xl:basis-1/4";
 
   return (
     <div>
@@ -73,15 +77,74 @@ const Exclusive = () => {
           </div>
         </div>
         <div
-          className="relative py-10  lg:py-40 bg-contain bg-no-repeat"
+          className="relative py-10  lg:py-30 bg-contain bg-no-repeat"
           style={{ backgroundImage: `url(${EXCLUSIVECONTENTBG.src})` }}
         >
-          <Carousel className="select-none z-50">
+          <Carousel className="select-none">
             <CarouselContent>
               {data.map((item, index) => (
-                <CarouselItem key={index} className={`${basis}`}>
-                  <div>
-                    <Image src={item.img} alt={item.name} />
+                <CarouselItem
+                  key={index}
+                  className={`${basis} xl:mx-4 2xl:mx-0`}
+                >
+                  <div className="relative z-0 w-fit my-10">
+                    {item.img && (
+                      <Image
+                        src={item.img}
+                        alt={item.name}
+                        className="z-0 relative"
+                      />
+                    )}
+                    {item.SVOD && (
+                      <div className="absolute -top-10 -right-2 z-50">
+                        <ul className="bg-gradient-to-b from-[#ffffff] to-[transparent] backdrop-blur-md rounded-md px-2 py-4 space-y-2 text-black font-[600] text-xs xl:text-sm">
+                          <li>Subscription</li>
+                          <li>Subscription</li>
+                        </ul>
+                      </div>
+                    )}
+                    {item.HYBRID && (
+                      <>
+                        <div className="absolute top-1/2 -left-6 z-50 flex bg-white text-black rounded-full px-2.5 py-2 font-bold text-xs xl:text-sm items-center">
+                          SVOD <CircleDot size={20} className="ms-1.5" />
+                        </div>
+                        <div className="absolute top-1/4 -right-9 z-50 flex bg-[#EED98F] text-black rounded-full px-2.5 py-2 font-bold text-xs xl:text-sm items-center">
+                          <TicketPercent size={20} className="me-1.5" /> TVOD
+                        </div>
+                      </>
+                    )}
+                    {item.CATCHUP && (
+                      <>
+                        <div className="bg-white rounded-md text-center space-y-2 px-2 py-3 absolute -top-8 -right-4 z-50">
+                          <div className="text-black font-[600] text-[12px]">
+                            Subscription
+                          </div>
+                          <div className="bg-[#EAEAFA] text-[9px] text-[#626269] w-full rounded-md px-2 py-2">
+                            Coupons Applied for this
+                            <p className="text-black font-[600] mt-1 text-sm">
+                              30% Off
+                            </p>
+                          </div>
+                          <div className="bg-[#006F42] w-full rounded-md px-2 py-2 text-[11px]">
+                            Pay Now
+                          </div>
+                        </div>
+                        <div className="absolute bottom-1/5 -left-6 z-50 flex bg-[#EED98F] text-black rounded-full px-2.5 py-2 font-bold text-[10px] items-center">
+                          <TicketPercent size={16} className="me-1.5" /> Apply
+                          Coupon
+                        </div>
+                      </>
+                    )}
+                    {item.SVODp && (
+                      <>
+                        <div className="absolute top-5 -left-6 z-50">
+                          <Image src={SVODpLeft} alt="SVOD Overlay Left" />
+                        </div>
+                        <div className="absolute top-0 -right-14 z-50">
+                          <Image src={SVODpRight} alt="SVOD Overlay Right" />
+                        </div>
+                      </>
+                    )}
                   </div>
                 </CarouselItem>
               ))}

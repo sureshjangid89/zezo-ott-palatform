@@ -85,15 +85,17 @@ const BeautifullyDesigned = () => {
             <span className="font-[700]">mobile platforms</span> on the planet.
           </p>
           <div className="relative my-8">
-            <div className="relative mx-auto w-fit">
+            <div className="relative mx-3 md:mx-auto w-fit">
               <Image
                 src={CustomFeatures}
                 className="mx-auto shadow-[0px_0px_50px_10px_rgba(0,111,66,0.25)]"
                 alt="Custom Features"
               />
               <div className="border absolute w-full h-full bottom-full translate-y-[100%] rounded-md z-20 pointer-events-none" />
+              <div className="absolute -top-8 left-0 w-1/2 h-[1px] bg-white" />
+              <div className="hidden md:visible absolute top-30 rotate-90 -left-35 w-1/2 h-[1px] bg-white" />
             </div>
-            <Carousel className="absolute bottom-1/6 xl:bottom-1/7 translate-y-1/5 lg:translate-y-1/8 left-0 z-10">
+            <Carousel className="absolute bottom-1/6 xl:bottom-1/7 translate-y-1/5 lg:translate-y-1/7 left-0 z-10">
               <CarouselContent className="lg:pr-[15%]">
                 {CarouselData.map((item, index) => (
                   <CarouselItem

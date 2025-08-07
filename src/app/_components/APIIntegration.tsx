@@ -12,7 +12,6 @@ import SevenSwords from "@/assets/svg/ApiIntegration/SevenSwords.svg";
 import APPLETV from "@/assets/svg/APPLETV.svg";
 import AvengersEndgame from "@/assets/svg/AvengersEndgame.svg";
 import ChooseThePlan from "@/assets/svg/ChooseThePlan.svg";
-import FOOTER from "@/assets/svg/Footer.svg";
 import IOSAndAndroidBG from "@/assets/svg/IOSAndAndroidBG.svg";
 import ANDROID from "@/assets/svg/IosAndroid/ANDROID.svg";
 import DownloadBubble from "@/assets/svg/IosAndroid/DownloadBubble.svg";
@@ -420,7 +419,7 @@ const APIIntegration = () => {
                 <Image src={APPLETV} className="mx-auto border" alt="APPLETV" />
               </div>
             </div>
-            <div className="mt-10 text-xs xs:text-sm xl:text-lg lg:px-30 font-[200] md:font-[400] leading-5 xl:leading-7">
+            <div className="mt-10 text-xs xs:text-sm lg:text-[16px] 2xl:text-lg lg:px-30 font-[200] md:font-[400] leading-5 lg:leading-6 xl:leading-7">
               <span className="text-[#006F42]">AT ZEZO</span>, WE ARE COMMITTED
               TO HELPING YOU CREATE A POWERFUL, USER-FRIENDLY, AND{" "}
               <span className="text-[#006F42]">
@@ -439,7 +438,7 @@ const APIIntegration = () => {
           </div>
         </CustomContainer>
       </div>
-      <Image className="w-full" src={FOOTER} alt="FOOTER" />
+      {/* <Image className="w-full" src={FOOTER} alt="FOOTER" /> */}
     </div>
   );
 };

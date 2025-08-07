@@ -47,21 +47,21 @@ const Features = () => {
         />
 
         <div className="header-one my-8 lg:my-10 pt-5 md:pt-10">Features</div>
-        <p className="font-[700] text-left md:text-center">
+        <p className="font-[700] text-center">
           Multiple Monetization Models:
         </p>
         <div className="grid md:flex justify-around gap-6 mt-5">
-          <p className="text-left md:text-center">
+          <p className="text-center">
             SVOD
             <br />
             <span className="font-[700]">(Subscription Video on Demand)</span>
           </p>
-          <p className="text-left md:text-center">
+          <p className="text-center">
             TVOD
             <br />
             <span className="font-[700]">(Transactional Video on Demand)</span>
           </p>
-          <p className="text-left md:text-center">
+          <p className="text-center">
             AVOD
             <br />
             <span className="font-[700]">(Advertising Video on Demand)</span>
