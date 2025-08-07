@@ -16,6 +16,7 @@ import IOSAndAndroidBG from "@/assets/svg/IOSAndAndroidBG.svg";
 import ANDROID from "@/assets/svg/IosAndroid/ANDROID.svg";
 import DownloadBubble from "@/assets/svg/IosAndroid/DownloadBubble.svg";
 import EpisodesScreen from "@/assets/svg/IosAndroid/EpisodesScreen.svg";
+import EpisodesScreenOld from "@/assets/svg/IosAndroid/EpisodesScreenOld.svg";
 import IOS from "@/assets/svg/IosAndroid/IOS.svg";
 import IPADANDROID from "@/assets/svg/IpadAndroid.svg";
 import MOBILE from "@/assets/svg/MOBILE.svg";
@@ -328,7 +329,7 @@ const APIIntegration = () => {
                 <Image
                   src={DownloadBubble}
                   className="w-auto lg:w-[40%] mx-auto lg:mx-0 xl:w-auto"
-                  alt="EpisodesScreen"
+                  alt="DownloadBubble"
                 />
               </div>
               <div className="mx-auto space-y-20 lg:space-y-0 order-0 lg:order-1">
@@ -397,7 +398,7 @@ const APIIntegration = () => {
                   </span>
                   <Image
                     className="h-full bg-black border"
-                    src={EpisodesScreen}
+                    src={EpisodesScreenOld}
                     alt="EpisodesScreen"
                   />
                 </div>
