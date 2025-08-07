@@ -2,7 +2,7 @@ import ZombieReddy from "@/assets/images/ZombieReddy.jpg";
 import TextIcons from "@/assets/svg/AboutImgTextIcons.svg";
 import AdminDarshoo from "@/assets/svg/AdminDarshoo.svg";
 import ANDROIDTV from "@/assets/svg/ANDROIDTV.svg";
-import APIIntegrationBG from "@/assets/svg/ApiIntegration/APIIntegrationBG.svg";
+import APIIntegrationBG from "@/assets/svg/ApiIntegration/APIIntegrationBG.png";
 import ChennaiCentral from "@/assets/svg/ApiIntegration/ChennaiCentral.svg";
 import Conan from "@/assets/svg/ApiIntegration/Conan.svg";
 import HeyRam from "@/assets/svg/ApiIntegration/HeyRam.svg";
@@ -20,7 +20,7 @@ import EpisodesScreen from "@/assets/svg/IosAndroid/EpisodesScreen.svg";
 import IOS from "@/assets/svg/IosAndroid/IOS.svg";
 import IPADANDROID from "@/assets/svg/IpadAndroid.svg";
 import MOBILE from "@/assets/svg/MOBILE.svg";
-import MultiMedia from "@/assets/svg/MultiMedia.svg";
+import MultiMedia from "@/assets/svg/MultiMediaNew.svg";
 import ZEZOLOGO from "@/assets/svg/ZEZOLOGO.svg";
 import QR from "@/assets/svg/zezotvQR.svg";
 import CustomContainer from "@/components/CustomContainer";
@@ -122,7 +122,7 @@ const APIIntegration = () => {
             <Image
               src={ChooseThePlan}
               alt="Choose The Plan"
-              className="mx-auto w-[80%] border"
+              className="mx-auto w-[80%] border shadow-[0px_0px_50px_10px_rgba(0,111,66,0.25)] md:shadow-[0px_0px_60px_50px_rgba(0,111,66,0.25)]"
             />
             <div
               className="absolute inset-x-0 top-0 h-full -z-10 pointer-events-none transition-all duration-300
@@ -154,8 +154,20 @@ const APIIntegration = () => {
             </div>
           </div>
           <div className="py-10 relative h-fit">
-            <Image src={MultiMedia} alt="Multi Media" className="shadow-lg" />
-            <Carousel className="absolute bottom-0 translate-y-1/6 z-10">
+            <div className="relative w-[80%] xl:w-fit my-10">
+              <span className="block lg:hidden text-xs mb-4 font-[300]">
+                WEB BROWSERS & RESPONSIVE
+              </span>
+              <Image
+                src={MultiMedia}
+                alt="Multi Media"
+                className="shadow-[0_0_70px_30px_rgba(0,0,0,0.25)]"
+              />
+              <span className="hidden font-[500] lg:block absolute tracking-[0.2em] rotate-90 translate-x-1/2 top-1/4 -right-5 xl:-right-10 -translate-y-1/2 text-md xl:text-lg before:content-[''] before:w-1/2 before:absolute before:left-[calc(100%+20px)] before:top-1/2 before:translate-y-1/2 before:h-[1px] before:bg-white before:rounded-full">
+                WEB BROWSERS & RESPONSIVE
+              </span>
+            </div>
+            <Carousel className="absolute bottom-0 translate-y-1/3 z-10">
               <span className="absolute sm:text-lg left-1/9 top-1/6 md:top-1/10 font-[600]">
                 Continue Watching
               </span>
@@ -190,7 +202,7 @@ const APIIntegration = () => {
             </div>
             <div className="relative z-0">
               <div className="w-full relative z-0">
-                <div className="py-10 xl:py-0 xl:absolute xl:-top-1/2  xl:translate-x-1/2 2xl:translate-x-1 xl:translate-y-1/2 right-1/5 2xl:right-1/6 text-lg">
+                <div className="py-10 xl:py-0 xl:absolute xl:-top-1/2  xl:translate-x-1/2 2xl:translate-x-1 xl:translate-y-1/2 right-1/8 2xl:right-1/6 text-lg">
                   <div>
                     <div className="text-[#006F42] font-[500] text-sm lg:text-lg">
                       TV CONNECTION SUCCESSFUL
