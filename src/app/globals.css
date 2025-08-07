@@ -67,8 +67,8 @@ body {
 
 .subheader-one {
   font-size: 16px;
-  line-height: 30px;
-  font-weight: 300;
+  font-weight: 200;
+  line-height: 28px;
   text-transform: uppercase;
   text-align: center;
 }
@@ -80,7 +80,6 @@ body {
 
   .subheader-one {
     font-size: 14px;
-    line-height: 22px;
   }
 }
 
@@ -91,7 +90,7 @@ body {
 
   .subheader-one {
     font-size: 13px;
-    line-height: 18px;
+    line-height: 24px;
   }
 }
 
@@ -102,7 +101,7 @@ body {
 
   .subheader-one {
     font-size: 11px;
-    line-height: 14px;
+    line-height: 20px;
   }
 }
 

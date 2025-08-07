@@ -99,7 +99,7 @@ const APIIntegration = () => {
       <CustomContainer>
         <div className="subheader-one mt-6 md:mt-10">
           <div className="text-lg lg:text-xl font-[700]">API Integration:</div>
-          <div className="mt-3 lg:mt-5 font-[300] text-left md:text-center space-y-2 md:space-y-0">
+          <div className="mt-3 lg:mt-5 font-[200] text-left md:text-center space-y-2 md:space-y-0">
             <p>
               <span className="font-[700]">Payment Gateway Integration</span> :
               Safely accept payments for{" "}
@@ -137,10 +137,10 @@ const APIIntegration = () => {
       <CustomContainer margin={false}>
         <div className="subheader-one mt-8 lg:mt-15">
           <div className="mx-3 lg:mx-8 2xl:mx-2">
-            <div className="text-xl lg:text-2xl">
+            <div className="text-xl lg:text-2xl font-bold">
               MULTI - DEVICE AVAILABILITY
             </div>
-            <div className="mt-3 font-[300] lg:mt-5 text-left md:text-center space-y-2 md:space-y-0">
+            <div className="mt-3 font-[200] lg:mt-5 text-left md:text-center space-y-2 md:space-y-0">
               <p className="px-0 md:px-30">
                 ENJOY <span className="font-[700]">ZEZO</span> ON IOS AND{" "}
                 <span className="font-[700]">ANDROID PHONES</span> AND{" "}
@@ -256,23 +256,33 @@ const APIIntegration = () => {
         </div>
       </CustomContainer>
       <CustomContainer>
-        <div className="pb-10 lg:py-10 relative space-y-5 lg:space-y-0">
-          <div className="relative z-0">
+        <div className="pb-10 lg:py-40 relative space-y-5 lg:space-y-0">
+          <div className="relative z-0 inline-block">
+            {/* IPAD AND ANDROID TABLETS */}
             <span className="lg:absolute tracking-[0.2em] -top-12 left-0 text-xs lg:text-lg before:content-[''] before:w-full before:lg:absolute before:-right-[calc(50%+20px)] before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
-              IPAD AND ANDROID TABLETS
+              IPAD AND ANDROID TABLETS{" "}
+              <span className="block lg:hidden ">(VERTICAL)</span>
             </span>
-            {/* <span className="absolute tracking-[0.2em] rotate-90 top-1/2 leading-0 w-1/2 -right-55 text-lg before:content-[''] before:w-full before:absolute before:-left-[calc(50%+20px)] before:-translate-x-1/2 before:top-1/2  before:-translate-y-1/2 before:h-[1px] before:bg-white before:rounded-full">
-              VERTICAL
-            </span> */}
+
+            {/* Image */}
             <Image
               src={IPADANDROID}
               className="border rounded-xs w-fit mt-2 lg:mt-0"
               alt="Ipad and Android"
             />
+
+            <span className="hidden lg:block absolute tracking-[0.2em] rotate-90 top-1/3 -right-24 -translate-y-1/2 text-xs lg:text-lg before:content-[''] before:w-full before:absolute before:-left-[calc(100%+20px)] before:top-1/2 before:-translate-y-1/2 before:h-[1px] before:bg-white before:rounded-full">
+              VERTICAL
+            </span>
+            {/* VERTICAL on right side */}
           </div>
-          <div className="lg:absolute bottom-1/8 right-0 z-0">
-            <span className="lg:absolute tracking-[0.2em] -top-12 right-0 text-xs lg:text-lg before:content-[''] before:w-full before:lg:absolute before:-left-[calc(50%+20px)] before:-translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
+
+          <div className="lg:absolute bottom-0 right-0 z-0">
+            <span className="hidden lg:block lg:absolute tracking-[0.2em] -top-12 right-0 text-xs lg:text-lg before:content-[''] before:w-full before:lg:absolute before:-left-[calc(50%+20px)] before:-translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
               LANDSCAPE
+            </span>
+            <span className="block lg:hidden tracking-[0.2em] text-xs">
+              (LANDSCAPE)
             </span>
             <Image
               src={AdminDarshoo}
@@ -283,7 +293,7 @@ const APIIntegration = () => {
         </div>
       </CustomContainer>
       <div
-        className="w-full bg-[#050302] bg-no-repeat"
+        className="w-full bg-[#050302] bg-no-repeat lg:mt-10"
         style={{
           backgroundImage: `url(${IOSAndAndroidBG.src})`,
           backgroundSize: "100%, 100%",
@@ -300,7 +310,7 @@ const APIIntegration = () => {
             </div>
             <div className="pt-20 lg:py-20 grid grid-cols-1 lg:grid-cols-2 relative w-full">
               <div className="lg:ml-10 pt-20 lg:py-0 self-center z-20 order-1 lg:order-0">
-                <div className="xl:ml-10 xl:text-lg font-[700] leading-5 mb-5 text-center lg:text-left uppercase w-fit grid xl:place-items-center">
+                <div className="mx-auto lg:ml-3 xl:ml-10 mb-5 xl:text-lg font-[700] leading-6 text-center uppercase w-fit grid xl:place-items-center">
                   <span>We Support</span>
                   <span>All the Platform</span>
                 </div>
@@ -350,7 +360,7 @@ const APIIntegration = () => {
                   }}
                 />
               </div>
-              <div className="mt-4 text-xs md:text-sm xl:text-lg leading-5 lg:px-30 xl:leading-7">
+              <div className="mt-4 text-xs md:text-sm xl:text-lg leading-6 lg:px-30 xl:leading-8">
                 DISCOVER A USER-FRIENDLY INTERFACE WITH INTUITIVE NAVIGATION,
                 PERSONALIZED RECOMMENDATIONS, AND EASY-TO-USE SEARCH
                 FUNCTIONALITY, ENSURING A SEAMLESS AND ENJOYABLE VIEWING
@@ -398,7 +408,7 @@ const APIIntegration = () => {
                 <Image src={APPLETV} className="mx-auto border" alt="APPLETV" />
               </div>
             </div>
-            <div className="mt-10 text-xs xl:text-lg lg:px-30 font-[300] md:font-[400] leading-4 lg:leading-6">
+            <div className="mt-10 text-xs xs:text-sm xl:text-lg lg:px-30 font-[200] md:font-[400] leading-5 xl:leading-7">
               <span className="text-[#006F42]">AT ZEZO</span>, WE ARE COMMITTED
               TO HELPING YOU CREATE A POWERFUL, USER-FRIENDLY, AND{" "}
               <span className="text-[#006F42]">

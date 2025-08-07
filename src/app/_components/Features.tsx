@@ -37,7 +37,7 @@ const Features = () => {
 
   return (
     <CustomContainer className="relative" margin={false}>
-      <div className="subheader-one space-y-1 mx-3 lg:mx-8 2xl:mx-2">
+      <div className="space-y-1 mx-3 lg:mx-8 2xl:mx-2">
         <div
           className="absolute inset-x-0 top-0 h-full -z-10 pointer-events-none transition-all duration-300 
              [--gradient-size:60%_40%] md:[--gradient-size:35%_40%]"
@@ -50,7 +50,7 @@ const Features = () => {
         <p className="font-[700] text-left md:text-center">
           Multiple Monetization Models:
         </p>
-        <div className="flex justify-between gap-6 mt-2">
+        <div className="grid md:flex justify-around gap-6 mt-5">
           <p className="text-left md:text-center">
             SVOD
             <br />
@@ -67,7 +67,7 @@ const Features = () => {
             <span className="font-[700]">(Advertising Video on Demand)</span>
           </p>
         </div>
-        <div className="text-xs mt-10">Personalized Ad Network.</div>
+        <div className="text-sm mt-10 text-center font-[200]">Personalized Ad Network.</div>
       </div>
       <div
         className="relative bg-no-repeat bg-center bg-contain"
@@ -92,11 +92,11 @@ const Features = () => {
           }}
         />
         <Carousel>
-          <CarouselContent className="ml-[10%] pr-[15%]">
+          <CarouselContent className="ml-[10%] pr-[25%]">
             {CarouselData.map((item, index) => (
               <CarouselItem
                 key={index}
-                className={`${basis} py-20 select-none`}
+                className={`${basis} py-20 mx-5 select-none`}
               >
                 <div className="relative">
                   <Image src={item.img} alt={item.name} />

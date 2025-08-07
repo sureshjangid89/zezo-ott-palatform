@@ -72,12 +72,12 @@ const BeautifullyDesigned = () => {
 
   return (
     <div
-      className="bg-no-repeat bg-cover"
+      className="bg-no-repeat bg-contain"
       style={{ backgroundImage: `url(${EngageUser.src})` }}
     >
       <CustomContainer margin={false}>
         <div className="text-sm xl:text-lg md:text-center uppercase">
-          <p className="lg:px-35 mx-3 lg:mx-8 2xl:mx-2 py-5 lg:py-10 font-[300]">
+          <p className="lg:px-35 mx-3 lg:mx-8 2xl:mx-2 pt-5 lg:pt-10 font-[200]">
             Engage users with{" "}
             <span className="font-[700]">beautifully designed</span>,
             feature-rich mobile apps.Unlock{" "}
@@ -90,7 +90,7 @@ const BeautifullyDesigned = () => {
               className="mx-auto"
               alt="Custom Features"
             />
-            <Carousel className="absolute bottom-1/6 translate-y-1/5 lg:translate-y-1/8 left-0 z-10">
+            <Carousel className="absolute bottom-1/6 xl:bottom-1/7 translate-y-1/5 lg:translate-y-1/8 left-0 z-10">
               <CarouselContent className="lg:pr-[15%]">
                 {CarouselData.map((item, index) => (
                   <CarouselItem

@@ -16,21 +16,19 @@ const About = () => {
         />
         <div className="subheader-one mx-3 lg:mx-8">
           <h1 className="header-one text-primary-kolar">ABOUT THE PROJECT</h1>
-          <div className="mt-3 lg:mt-5 space-y-1 lg:space-y-0">
-            <p className="text-left lg:text-center font-[300]">
+          <div className="mt-3 lg:mt-5 md:leading-6 xl:leading-7">
+            <p className="text-left md:text-center">
               <span className="font-[700]">ZEZO</span> is an innovative Indian
               VOD (Video-on-Demand) platform that boasts an extensive library of{" "}
               <span className="font-[700]">India-centric</span> content.
             </p>
-            <p className="text-left lg:text-center font-[300]">
-              With its availability on{" "}
-              <span className="font-[700]">
-                iOS and Android smartphones and tablets, web browsers, Apple TV,
-                Android TV, and Smart TVs.{" "}
-              </span>
+            <p className="text-left md:text-center">
+              With its availability on iOS and Android smartphones and tablets,
+              web browsers, Apple TV,{" "}
+              <span className="font-[700]">Android TV</span>, and Smart TVs.{" "}
             </p>
-            <p className="text-left lg:text-center font-[300]">
-              <span className="text-[#005f37] font-[900]">ZEZO</span> provides
+            <p className="text-left md:text-center">
+              <span className="text-[#005f37] font-[700]">ZEZO</span> provides
               an immersive and enriching viewing experience.
             </p>
           </div>
@@ -58,7 +56,7 @@ const About = () => {
               alt="About Project Text Icons"
             />
           </div>
-          <p className="subheader-one 2xl:px-90 font-[300]">
+          <p className="subheader-one 2xl:px-90">
             Reach a vast audience by offering seamless, user-friendly apps for
             every device Android and iOS devices.
           </p>
