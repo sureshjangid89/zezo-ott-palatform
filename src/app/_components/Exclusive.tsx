@@ -57,7 +57,7 @@ const data = [
 ];
 
 const Exclusive = () => {
-  const basis = "grid justify-center sm:basis-1/2 md:basis-1/3 xl:basis-1/4";
+  const basis = "grid justify-center lg:justify-start sm:basis-1/2 lg:basis-1/3 xl:basis-1/4";
 
   return (
     <div>
@@ -140,7 +140,7 @@ const Exclusive = () => {
                         <div className="absolute top-5 -left-6 z-50">
                           <Image src={SVODpLeft} alt="SVOD Overlay Left" />
                         </div>
-                        <div className="absolute top-0 -right-14 z-50">
+                        <div className="absolute top-0 -right-6 z-50">
                           <Image src={SVODpRight} alt="SVOD Overlay Right" />
                         </div>
                       </>

@@ -12,8 +12,10 @@ export default function Home() {
       <Exclusive />
       <Features />
       <BeautifullyDesigned />
-      <APIIntegration />
-      <Footer />
+      <div>
+        <APIIntegration />
+        <Footer />
+      </div>
     </div>
   );
 }

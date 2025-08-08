@@ -328,7 +328,7 @@ const APIIntegration = () => {
                 </div>
                 <Image
                   src={DownloadBubble}
-                  className="w-auto lg:w-[40%] mx-auto lg:mx-0 xl:w-auto"
+                  className="w-[50%] lg:w-[40%] mx-auto lg:mx-0 xl:w-auto"
                   alt="DownloadBubble"
                 />
               </div>
@@ -414,7 +414,7 @@ const APIIntegration = () => {
                 </div>
               </div>
               <div className="w-full relative mt-10 xl:-mt-[1%] -z-20">
-                <span className="xl:absolute tracking-[0.2em] rotate-90 top-1/4 leading-0 w-1/2 right-10 text-xs lg:text-lg before:content-[''] before:w-1/4 before:xl:absolute before:right-5 before:-translate-x-1/2 before:top-1/2 before:h-[1px] before:bg-white before:rounded-full">
+                <span className="xl:absolute tracking-[0.2em] rotate-90 top-1/4 leading-0 w-1/2 right-0 text-xs lg:text-lg before:content-[''] before:w-1/4 before:xl:absolute before:right-5 before:-translate-x-1/2 before:top-1/2 before:h-[1px] before:bg-white before:rounded-full">
                   APPLE TV
                 </span>
                 <Image src={APPLETV} className="mx-auto border" alt="APPLETV" />
