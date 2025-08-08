@@ -21,7 +21,8 @@ import SVODp from "@/assets/svg/Exclusive/new/SVODImg.svg";
 import SVODpLeft from "@/assets/svg/Exclusive/new/SVODpOverlayLeft.svg";
 import SVODpRight from "@/assets/svg/Exclusive/new/SVODpOverlayRight.svg";
 import TVOD from "@/assets/svg/Exclusive/new/TVODImg.svg";
-import { CircleDot, TicketPercent } from "lucide-react";
+import PriceDot from "@/assets/svg/PriceDot.svg";
+import { Circle, CircleDot, TicketPercent } from "lucide-react";
 import DynamicWorld from "./DynamicWorld";
 
 const data = [
@@ -57,7 +58,8 @@ const data = [
 ];
 
 const Exclusive = () => {
-  const basis = "grid justify-center lg:justify-start sm:basis-1/2 lg:basis-1/3 xl:basis-1/4";
+  const basis =
+    "grid justify-center lg:justify-start sm:basis-1/2 lg:basis-1/3 xl:basis-1/4";
 
   return (
     <div>
@@ -77,7 +79,7 @@ const Exclusive = () => {
           </div>
         </div>
         <div
-          className="relative py-10  lg:py-30 bg-contain bg-no-repeat"
+          className="relative py-5 md:py-16 lg:py-25 xl:py-34 2xl:py-40 bg-contain bg-no-repeat"
           style={{ backgroundImage: `url(${EXCLUSIVECONTENTBG.src})` }}
         >
           <Carousel className="select-none">
@@ -97,9 +99,9 @@ const Exclusive = () => {
                     )}
                     {item.SVOD && (
                       <div className="absolute -top-10 -right-2 z-50">
-                        <ul className="bg-gradient-to-b from-[#ffffff] to-[transparent] backdrop-blur-md rounded-md px-2 py-4 space-y-2 text-black font-[600] text-xs xl:text-sm">
-                          <li>Subscription</li>
-                          <li>Subscription</li>
+                        <ul className="bg-gradient-to-b from-[#ffffff] to-[#99999970] backdrop-blur-md rounded-md px-4 py-4 space-y-2 text-black font-[600] text-xs xl:text-sm">
+                          <li className="flex gap-2 items-center"><Image src={PriceDot} alt="PriceDot" /> ₹90/-</li>
+                          <li className="flex gap-2 items-center"><Circle size={15} className="text-[#006F42]" /> ₹90/-</li>
                         </ul>
                       </div>
                     )}
@@ -115,7 +117,7 @@ const Exclusive = () => {
                     )}
                     {item.CATCHUP && (
                       <>
-                        <div className="bg-white rounded-md text-center space-y-2 px-2 py-3 absolute -top-8 -right-4 z-50">
+                        <div className="bg-white rounded-md text-center space-y-1 px-1.5 py-2 absolute -top-9 -right-8 z-50">
                           <div className="text-black font-[600] text-[12px]">
                             Subscription
                           </div>

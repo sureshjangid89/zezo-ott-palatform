@@ -193,7 +193,7 @@ const APIIntegration = () => {
           </div>
           <div className="pt-30 pb-20 xl:py-50 relative mx-3 lg:mx-8 2xl:mx-2">
             <div className="lg:p-2 border rounded-sm w-fit relative z-0">
-              <div className="shadow-[0px_0px_100px_10px_#055835] w-fit">
+              <div className="shadow-[0px_0px_40px_4px_#055835] xl:shadow-[0px_0px_70px_10px_#055835] w-fit">
                 <span className="absolute -top-8 font-[500] md:-top-12 left-0 tracking-[0.2em] lg:text-lg before:content-[''] before:w-[300px] before:lg:absolute before:-right-40 before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
                   Smart TVS & Apple TV and Android TV
                 </span>
@@ -414,7 +414,7 @@ const APIIntegration = () => {
                 </div>
               </div>
               <div className="w-full relative mt-10 xl:-mt-[1%] -z-20">
-                <span className="xl:absolute tracking-[0.2em] rotate-90 top-1/4 leading-0 w-1/2 right-0 text-xs lg:text-lg before:content-[''] before:w-1/4 before:xl:absolute before:right-5 before:-translate-x-1/2 before:top-1/2 before:h-[1px] before:bg-white before:rounded-full">
+                <span className="xl:absolute tracking-[0.2em] rotate-90 top-1/4 leading-0 w-1/2 right-14 text-xs lg:text-lg before:content-[''] before:w-1/4 before:xl:absolute before:right-5 before:-translate-x-1/2 before:top-1/2 before:h-[1px] before:bg-white before:rounded-full">
                   APPLE TV
                 </span>
                 <Image src={APPLETV} className="mx-auto border" alt="APPLETV" />
