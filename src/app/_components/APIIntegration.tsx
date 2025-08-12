@@ -1,26 +1,26 @@
+import APPLETV from "@/assets/images/AppleTV.png";
+import EpisodesScreenOld from "@/assets/images/EpisodesScreen.png";
+import MOBILE from "@/assets/images/Mobile.png";
 import ZombieReddy from "@/assets/images/ZombieReddy.jpg";
 import TextIcons from "@/assets/svg/AboutImgTextIcons.svg";
 import AdminDarshoo from "@/assets/svg/AdminDarshoo.svg";
 import ANDROIDTV from "@/assets/svg/ANDROIDTV.svg";
 import APIIntegrationBG from "@/assets/svg/ApiIntegration/APIIntegrationBG.png";
-import ChennaiCentral from "@/assets/svg/ApiIntegration/ChennaiCentral.svg";
-import Conan from "@/assets/svg/ApiIntegration/Conan.svg";
-import HeyRam from "@/assets/svg/ApiIntegration/HeyRam.svg";
-import LeagueOfGods from "@/assets/svg/ApiIntegration/LeagueOfGods.svg";
-import Nezha from "@/assets/svg/ApiIntegration/Nezha.svg";
-import SevenSwords from "@/assets/svg/ApiIntegration/SevenSwords.svg";
-import APPLETV from "@/assets/svg/APPLETV.svg";
+import ChennaiCentral from "@/assets/images/MultiMedia/ChennaiCentral.png";
+import Conan from "@/assets/images/MultiMedia/Conan.png";
+import HeyRam from "@/assets/images/MultiMedia/Comrade.png";
+import LeagueOfGods from "@/assets/images/MultiMedia/LeagueOfGods.png";
+import Nezha from "@/assets/images/MultiMedia/Nezha.png";
+import SevenSwords from "@/assets/images/MultiMedia/SevenSwords.png";
 import AvengersEndgame from "@/assets/svg/AvengersEndgame.svg";
 import ChooseThePlan from "@/assets/svg/ChooseThePlan.svg";
 import IOSAndAndroidBG from "@/assets/svg/IOSAndAndroidBG.svg";
 import ANDROID from "@/assets/svg/IosAndroid/ANDROID.svg";
-import DownloadBubble from "@/assets/svg/IosAndroid/DownloadBubble.svg";
-import EpisodesScreen from "@/assets/svg/IosAndroid/EpisodesScreen.svg";
-import EpisodesScreenOld from "@/assets/svg/IosAndroid/EpisodesScreenOld.svg";
-import IOS from "@/assets/svg/IosAndroid/IOS.svg";
+import DownloadBubble from "@/assets/images/DownloadBubble.png";
+import EpisodesScreen from "@/assets/images/EpisodesScreenTop.png";
+import IOS from "@/assets/images/IOS.png";
 import IPADANDROID from "@/assets/svg/IpadAndroid.svg";
-import MOBILE from "@/assets/svg/MOBILE.svg";
-import MultiMedia from "@/assets/svg/MultiMediaNew.svg";
+import MultiMedia from "@/assets/images/MultiMedia.png";
 import ZEZOLOGO from "@/assets/svg/ZEZOLOGO.svg";
 import QR from "@/assets/svg/zezotvQR.svg";
 import CustomContainer from "@/components/CustomContainer";
@@ -35,51 +35,51 @@ import Image from "next/image";
 
 const CarouselData = [
   {
-    name: "Bhaukaal",
+    name: "ChennaiCentral",
     img: ChennaiCentral,
   },
   {
-    name: "Custody",
+    name: "Conan",
     img: Conan,
   },
   {
-    name: "Mulan",
+    name: "HeyRam",
     img: HeyRam,
   },
   {
-    name: "Bhaukaal",
+    name: "LeagueOfGods",
     img: LeagueOfGods,
   },
   {
-    name: "Custody",
+    name: "Nezha",
     img: Nezha,
   },
   {
-    name: "Mulan",
+    name: "SevenSwords",
     img: SevenSwords,
   },
   {
-    name: "Bhaukaal",
+    name: "ChennaiCentral",
     img: ChennaiCentral,
   },
   {
-    name: "Custody",
+    name: "Conan",
     img: Conan,
   },
   {
-    name: "Mulan",
+    name: "HeyRam",
     img: HeyRam,
   },
   {
-    name: "Bhaukaal",
+    name: "LeagueOfGods",
     img: LeagueOfGods,
   },
   {
-    name: "Custody",
+    name: "Nezha",
     img: Nezha,
   },
   {
-    name: "Mulan",
+    name: "SevenSwords",
     img: SevenSwords,
   },
 ];
