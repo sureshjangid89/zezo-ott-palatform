@@ -41,7 +41,12 @@ const DynamicWorld = () => {
           alt="Exclusive"
         />
         <div className="absolute inset-0 top-[3px] 2xl:top-[4px] hidden xl:block w-full -translate-y-0 md:-translate-y-1/54 lg:-translate-y-1/9">
-          <Image src={ExclusiveImgTop} draggable={false} className="w-full" alt="Exclusive" />
+          <Image
+            src={ExclusiveImgTop}
+            draggable={false}
+            className="w-full"
+            alt="Exclusive"
+          />
         </div>
         <CustomContainer className="relative bg-[#005935] xl:bg-transparent xl:absolute z-50 inset-0">
           <div className="grid lg:flex justify-between gap-4 pt-5 lg:pt-10">
@@ -120,11 +125,22 @@ const DynamicWorld = () => {
         <div className="absolute w-full -bottom-4 bg-black right-0 h-5 md:h-10 z-20" />
         <Image src={DYNAMICIMGBottom} alt="Exclusive" className="w-full" />
         <div className="absolute inset-0 top-0 h-fit">
-          <Image
-            src={ExclusiveImgBottom}
-            className="w-full h-full"
-            alt="Exclusive"
-          />
+          <div className="relative">
+            <Image
+              src={ExclusiveImgBottom}
+              className="w-full h-full"
+              alt="Exclusive"
+            />
+            <div className="relative w-full overflow-hidden pt-[56.25%]">
+              <iframe
+                className="absolute border top-1 lg:top-3 xl:top-5 left-[calc(50%+4px)] lg:left-[calc(50%+9px)] -translate-x-1/2 w-[54%] md:w-[53.5%] h-[46%] lg:h-[45.2%] 2xl:h-[46%]"
+                src={`https://www.youtube.com/embed/jNQXAC9IVRw`}
+                title="YouTube video player"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+              ></iframe>
+            </div>
+          </div>
         </div>
       </div>
     </div>

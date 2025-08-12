@@ -139,7 +139,7 @@ const Exclusive = () => {
                     )}
                     {item.SVODp && (
                       <>
-                        <div className="absolute top-5 -left-6 z-50">
+                        <div className="absolute top-5 -left-4 z-50">
                           <Image src={SVODpLeft} alt="SVOD Overlay Left" />
                         </div>
                         <div className="absolute top-0 -right-6 z-50">

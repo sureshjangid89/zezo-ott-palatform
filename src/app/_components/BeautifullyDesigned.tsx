@@ -68,7 +68,7 @@ const CarouselData = [
 ];
 
 const BeautifullyDesigned = () => {
-  const basis = "grid justify-center basis-1/2 md:basis-1/4 lg:basis-1/5";
+  const basis = "grid md:justify-center basis-1/2 md:basis-1/4 lg:basis-1/5";
 
   return (
     <div
@@ -93,7 +93,7 @@ const BeautifullyDesigned = () => {
               />
               <div className="border absolute w-full h-full bottom-full translate-y-[100%] rounded-md z-20 pointer-events-none" />
               <div className="absolute -top-8 left-0 w-1/2 h-[1px] bg-white" />
-              <div className="hidden md:visible absolute top-30 rotate-90 -left-35 w-1/2 h-[1px] bg-white" />
+              <div className="hidden md:block absolute top-30 rotate-90 -left-35 w-1/2 h-[1px] bg-white" />
             </div>
             <Carousel className="absolute bottom-1/6 xl:bottom-1/7 translate-y-1/5 lg:translate-y-1/7 left-0 z-10">
               <CarouselContent className="lg:pr-[15%]">

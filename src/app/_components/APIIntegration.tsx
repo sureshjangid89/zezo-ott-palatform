@@ -191,7 +191,7 @@ const APIIntegration = () => {
               <CarouselNext />
             </Carousel>
           </div>
-          <div className="pt-30 pb-20 xl:py-50 relative mx-3 lg:mx-8 2xl:mx-2">
+          <div className="pt-30 pb-20 md:py-50 relative mx-3 lg:mx-8 2xl:mx-2">
             <div className="lg:p-2 border rounded-sm w-fit relative z-0">
               <div className="shadow-[0px_0px_40px_4px_#055835] xl:shadow-[0px_0px_70px_10px_#055835] w-fit">
                 <span className="absolute -top-8 font-[500] md:-top-12 left-0 tracking-[0.2em] lg:text-lg before:content-[''] before:w-[300px] before:lg:absolute before:-right-40 before:translate-x-1/2 before:top-1/2 before:-translate-y-1/2 before:h-[1.5px] before:bg-white before:rounded-full">
@@ -201,8 +201,8 @@ const APIIntegration = () => {
               </div>
             </div>
             <div className="relative z-0">
-              <div className="w-full relative z-0">
-                <div className="py-10 xl:py-0 xl:absolute xl:-top-1/2  xl:translate-x-1/2 2xl:translate-x-1 xl:translate-y-1/2 right-1/8 2xl:right-1/6 text-lg">
+              <div className="md:flex xl:block md:my-5 xl:my-0 w-full relative z-0">
+                <div className="bg-black/70 w-fit px-5 xl:px-0 mx-auto xl:mx-0 xl:bg-transparent py-10 xl:py-0 xl:absolute xl:-top-1/2  xl:translate-x-1/2 2xl:translate-x-1 xl:translate-y-1/2 right-1/8 2xl:right-1/6 text-lg">
                   <div>
                     <div className="text-[#006F42] font-[500] text-sm lg:text-lg">
                       TV CONNECTION SUCCESSFUL
@@ -231,10 +231,10 @@ const APIIntegration = () => {
                 <Image
                   src={ZombieReddy}
                   alt="Zombie Reddy"
-                  className="xl:-mt-[10%] mx-auto xl:mx-0 xl:ml-[25%] z-10 border rounded-sm xl:p-2"
+                  className="xl:-mt-[10%] md:w-[80%] xl:w-auto mx-auto xl:mx-0 xl:ml-[25%] z-10 border rounded-sm xl:p-2"
                 />
               </div>
-              <div className="md:absolute mt-6 mx-auto xl:mt-0 xl:mx-0 bottom-0 left-15 z-10 grid place-items-center border space-y-8 bg-black w-fit py-8 px-2">
+              <div className="absolute mt-6 mx-auto xl:mt-0 xl:mx-0 bottom-0 right-1/2 xl:left-15 z-10 grid place-items-center border space-y-8 bg-black w-fit py-8 px-2">
                 <div>
                   <span>Scan the QR below to continue.</span>
                 </div>
@@ -328,7 +328,7 @@ const APIIntegration = () => {
                 </div>
                 <Image
                   src={DownloadBubble}
-                  className="w-[50%] lg:w-[40%] mx-auto lg:mx-0 xl:w-auto"
+                  className="w-[50%] md:w-[40%] mx-auto lg:mx-0 xl:w-auto"
                   alt="DownloadBubble"
                 />
               </div>
