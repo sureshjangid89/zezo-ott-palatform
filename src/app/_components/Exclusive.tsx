@@ -14,10 +14,12 @@ import EXCLUSIVECONTENTBG from "@/assets/svg/ExclusiveContentbg.svg";
 // import SVOD from "@/assets/svg/Exclusive/SVOD.svg";
 // import TVOD from "@/assets/svg/Exclusive/TVOD.svg";
 import AVOD from "@/assets/svg/Exclusive/new/AVOD.svg";
-import CATCHUP from "@/assets/svg/Exclusive/new/CATCHUPImg.svg";
+// import CATCHUP from "@/assets/svg/Exclusive/new/CATCHUPImg.svg";
+import Coupons from "@/assets/svg/Exclusive/new/Coupons.svg";
 import HYBRID from "@/assets/svg/Exclusive/new/HYBRIDImg.svg";
 import SVOD from "@/assets/svg/Exclusive/new/SVOD.svg";
-import SVODp from "@/assets/svg/Exclusive/new/SVODImg.svg";
+// import SVODp from "@/assets/svg/Exclusive/new/SVODImg.svg";
+import ContentPartner from "@/assets/svg/Exclusive/new/ContentPartner.svg";
 import SVODpLeft from "@/assets/svg/Exclusive/new/SVODpOverlayLeft.svg";
 import SVODpRight from "@/assets/svg/Exclusive/new/SVODpOverlayRight.svg";
 import TVOD from "@/assets/svg/Exclusive/new/TVODImg.svg";
@@ -46,13 +48,13 @@ const data = [
     HYBRID: true,
   },
   {
-    name: "CATCHUP",
-    img: CATCHUP,
+    name: "Coupons & Promotion",
+    img: Coupons,
     CATCHUP: true,
   },
   {
-    name: "SVOD",
-    img: SVODp,
+    name: "Content Partner",
+    img: ContentPartner,
     SVODp: true,
   },
 ];
@@ -100,8 +102,8 @@ const Exclusive = () => {
                     {item.SVOD && (
                       <div className="absolute -top-10 -right-2 z-50">
                         <ul className="bg-gradient-to-b from-[#ffffff] to-[#99999970] backdrop-blur-md rounded-md px-4 py-4 space-y-2 text-black font-[600] text-xs xl:text-sm">
-                          <li className="flex gap-2 items-center"><Image src={PriceDot} alt="PriceDot" /> ₹90/-</li>
-                          <li className="flex gap-2 items-center"><Circle size={15} className="text-[#006F42]" /> ₹90/-</li>
+                          <li className="flex gap-2 items-center"><Image src={PriceDot} alt="PriceDot" /> ₹199/-</li>
+                          <li className="flex gap-2 items-center"><Circle size={15} className="text-[#006F42]" /> ₹299/-</li>
                         </ul>
                       </div>
                     )}

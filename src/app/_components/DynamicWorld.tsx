@@ -134,7 +134,7 @@ const DynamicWorld = () => {
             <div className="relative w-full overflow-hidden pt-[56.25%]">
               <iframe
                 className="absolute border top-1 lg:top-3 xl:top-5 left-[calc(50%+4px)] lg:left-[calc(50%+9px)] -translate-x-1/2 w-[54%] md:w-[53.5%] h-[46%] lg:h-[45.2%] 2xl:h-[46%]"
-                src={`https://www.youtube.com/embed/jNQXAC9IVRw`}
+                src={`https://www.youtube.com/embed/Op_UWVBWj3c`}
                 title="YouTube video player"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowFullScreen

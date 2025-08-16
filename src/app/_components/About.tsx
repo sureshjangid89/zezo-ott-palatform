@@ -1,4 +1,4 @@
-import AboutImg from "@/assets/images/AboutProjectImg.png";
+import AboutImg from "@/assets/images/AboutImgBordered.png";
 import TextIcons from "@/assets/svg/AboutImgTextIcons.svg";
 import CustomContainer from "@/components/CustomContainer";
 import Image from "next/image";

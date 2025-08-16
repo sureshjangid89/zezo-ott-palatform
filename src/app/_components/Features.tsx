@@ -1,6 +1,8 @@
 import DragDrop from "@/assets/svg/Features/DragDrop.svg";
 import ProfileName from "@/assets/svg/Features/ProfileName.svg";
 import Subtitles from "@/assets/svg/Features/Subtitles.svg";
+import GEO from "@/assets/svg/Features/GEO.svg";
+import Content from "@/assets/svg/Features/Content.svg";
 import RoleName from "@/assets/svg/Features/RoleName.svg";
 import FeaturesBG from "@/assets/svg/Features/FeaturesBG.svg";
 import CustomContainer from "@/components/CustomContainer";
@@ -29,6 +31,14 @@ const CarouselData = [
   {
     name: "Subtitles",
     img: Subtitles,
+  },
+  {
+    name: "GEO Location",
+    img: GEO,
+  },
+  {
+    name: "Content Partner",
+    img: Content,
   },
 ];
 
