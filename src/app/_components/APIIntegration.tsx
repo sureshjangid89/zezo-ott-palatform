@@ -88,7 +88,7 @@ const CarouselData = [
 
 const APIIntegration = () => {
   // const basis = "grid justify-center sm:basis-1/2 md:basis-1/3 lg:basis-1/6";
-  const basisMultiMedia = "grid justify-center basis-1/3 lg:basis-1/6";
+  const basisMultiMedia = "grid justify-center basis-1/3 md:basis-1/6";
 
   return (
     <div
@@ -183,7 +183,7 @@ const APIIntegration = () => {
                       <Image
                         src={item.img}
                         alt={item.name}
-                        className="w-50 lg:w-auto"
+                        className=""
                       />
                     </div>
                   </CarouselItem>
@@ -233,10 +233,10 @@ const APIIntegration = () => {
                 <Image
                   src={ZombieReddy}
                   alt="Zombie Reddy"
-                  className="xl:-mt-[10%] md:w-[80%] xl:w-auto mx-auto xl:mx-0 xl:ml-[25%] z-10 border rounded-sm xl:p-2"
+                  className="xl:-mt-[10%] mx-auto xl:mx-0 xl:ml-[25%] z-10 border rounded-sm xl:p-2"
                 />
               </div>
-              <div className="absolute mt-6 mx-auto xl:mt-0 xl:mx-0 bottom-0 right-1/2 xl:left-15 z-10 grid place-items-center border space-y-8 bg-black w-fit py-8 px-2">
+              <div className="absolute mt-6 mx-auto xl:mt-0 xl:mx-0 bottom-0 right-1/2 xl:left-25 z-10 grid place-items-center border space-y-8 bg-black w-fit py-8 px-2">
                 <div>
                   <span>Scan the QR below to continue.</span>
                 </div>
@@ -281,7 +281,7 @@ const APIIntegration = () => {
             {/* Image */}
             <Image
               src={IPADANDROID}
-              className="border rounded-xs w-fit mt-2 lg:mt-0"
+              className="border rounded-xs mt-2 lg:mt-0"
               alt="Ipad and Android"
             />
 
@@ -330,7 +330,7 @@ const APIIntegration = () => {
                 </div>
                 <Image
                   src={DownloadBubble}
-                  className="w-[50%] md:w-[40%] mx-auto lg:mx-0 xl:w-auto"
+                  className="mx-auto lg:mx-0"
                   alt="DownloadBubble"
                 />
               </div>
